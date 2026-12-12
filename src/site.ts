@@ -10,6 +10,8 @@ export const site = {
   },
   // Google Tag Manager 容器 ID；只在正式建置輸出，本機開發不載入
   gtmId: 'GTM-NMMDMD67',
+  // Google Search Console 擁有權驗證（HTML 標記），移除會導致驗證失效
+  googleSiteVerification: 'ba1zZ-RrmQZ1jR7ZU35Pkqby4H_M-CCs1b1kv1Xv1AM',
 };
 
 // 自我介紹（待確認：目前是暫擬的文字）
