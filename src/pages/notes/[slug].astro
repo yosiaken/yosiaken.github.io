@@ -1,0 +1,57 @@
+---
+// 單篇筆記。文章單語，只有一個網址；頁面語言跟著文章，語言切換指向另一語系的筆記列表。
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { getNotes, formatDate, type Note } from '../../lib/notes';
+import { t, localPath } from '../../site';
+
+export async function getStaticPaths() {
+  const notes = await getNotes();
+  return notes.map((note) => ({ params: { slug: note.id }, props: { note } }));
+}
+
+const { note } = Astro.props as { note: Note };
+const lang = note.data.lang;
+const s = t[lang];
+const { Content } = await render(note);
+const { date, updated } = note.data;
+---
+<Base lang={lang} title={note.data.title} description={note.data.summary} altHref={localPath(s.otherLang, '/notes/')} ogType="article">
+  <p class="back"><a href={localPath(lang, '/notes/')}>← {s.backToNotes}</a></p>
+  <article>
+    <header>
+      <h1>{note.data.title}</h1>
+      <p class="meta">
+        <time datetime={formatDate(date)}>{formatDate(date)}</time>
+        {updated && updated.getTime() !== date.getTime() && (
+          <span>（{s.noteUpdated} <time datetime={formatDate(updated)}>{formatDate(updated)}</time>）</span>
+        )}
+      </p>
+    </header>
+    <div class="prose">
+      <Content />
+    </div>
+  </article>
+  <p class="back end"><a href={localPath(lang, '/notes/')}>← {s.backToNotes}</a></p>
+</Base>
+
+<style>
+  .back { font-size: 14px; margin: 0 0 8px; }
+  .back a { color: var(--muted); }
+  .back.end { margin-top: 48px; }
+  h1 { font-size: 26px; line-height: 1.45; margin: 0 0 6px; }
+  .meta { font-size: 13px; color: var(--muted); margin: 0 0 32px; }
+
+  /* Markdown 內文排版 */
+  .prose :global(h2) { font-size: 20px; line-height: 1.5; margin: 40px 0 12px; }
+  .prose :global(h3) { font-size: 17px; margin: 28px 0 8px; }
+  .prose :global(p), .prose :global(ul), .prose :global(ol) { margin: 0 0 16px; }
+  .prose :global(li) { margin: 4px 0; }
+  .prose :global(blockquote) { margin: 0 0 20px; padding: 12px 18px; border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 6%, transparent); border-radius: 0 8px 8px 0; }
+  .prose :global(blockquote p:last-child) { margin-bottom: 0; }
+  .prose :global(:not(pre) > code) { font-size: .88em; padding: .1em .35em; border-radius: 4px; background: color-mix(in srgb, var(--text) 7%, transparent); overflow-wrap: anywhere; }
+  .prose :global(pre) { font-size: 14px; line-height: 1.6; padding: 14px 16px; border-radius: 8px; overflow-x: auto; margin: 0 0 20px; }
+  .prose :global(table) { width: 100%; border-collapse: collapse; font-size: 15px; margin: 0 0 20px; display: block; overflow-x: auto; }
+  .prose :global(th), .prose :global(td) { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  .prose :global(th) { font-weight: 600; }
+</style>

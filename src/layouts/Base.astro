@@ -6,13 +6,17 @@ interface Props {
   lang: Lang;
   title?: string;
   description: string;
+  // 單語頁面（筆記內文）沒有另一語言的對應頁：語言切換改指向這個網址，且不輸出 hreflang
+  altHref?: string;
+  ogType?: 'website' | 'article';
 }
-const { lang, title, description } = Astro.props;
+const { lang, title, description, ogType = 'website' } = Astro.props;
 const s = t[lang];
 // 沒給 title 的是首頁，用名字加定位；其他頁是「頁名 · Yosia」
 const fullTitle = title ? `${title} · ${site.name}` : s.homeTitle;
 const other = s.otherLang;
-const altHref = altPath(Astro.url.pathname, other);
+const hasAlternate = !Astro.props.altHref;
+const altHref = Astro.props.altHref ?? altPath(Astro.url.pathname, other);
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const zhUrl = new URL(altPath(Astro.url.pathname, 'zh'), Astro.site);
 const enUrl = new URL(altPath(Astro.url.pathname, 'en'), Astro.site);
@@ -41,10 +45,15 @@ const gtmId = import.meta.env.PROD ? site.gtmId : '';
   <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#161513" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href={canonical}>
-  <!-- 中英對應頁；x-default 指向中文版 -->
-  <link rel="alternate" hreflang="zh-Hant" href={zhUrl}>
-  <link rel="alternate" hreflang="en" href={enUrl}>
-  <link rel="alternate" hreflang="x-default" href={zhUrl}>
+  {hasAlternate && (
+    <>
+      <!-- 中英對應頁；x-default 指向中文版 -->
+      <link rel="alternate" hreflang="zh-Hant" href={zhUrl}>
+      <link rel="alternate" hreflang="en" href={enUrl}>
+      <link rel="alternate" hreflang="x-default" href={zhUrl}>
+    </>
+  )}
+  <link rel="alternate" type="application/rss+xml" title={s.rssTitle} href="/rss.xml">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="sitemap" href="/sitemap-index.xml">
 
@@ -53,7 +62,7 @@ const gtmId = import.meta.env.PROD ? site.gtmId : '';
   <meta property="og:title" content={fullTitle}>
   <meta property="og:description" content={description}>
   <meta property="og:url" content={canonical}>
-  <meta property="og:type" content="website">
+  <meta property="og:type" content={ogType}>
   <meta property="og:locale" content={s.ogLocale}>
   <meta property="og:locale:alternate" content={t[other].ogLocale}>
   <meta property="og:image" content={ogImage}>
@@ -97,7 +106,7 @@ const gtmId = import.meta.env.PROD ? site.gtmId : '';
     <footer class="site">
       <span>© {new Date().getFullYear()} {site.name}</span>
       <span>
-        <a href={site.links.github}>GitHub</a> · <a href={site.links.studio}>Yaton Studio</a> ·
+        <a href={site.links.github}>GitHub</a> · <a href={site.links.studio}>Yaton Studio</a> · <a href="/rss.xml">RSS</a> ·
         <a href={altHref} hreflang={t[other].htmlLang}>{lang === 'zh' ? 'English' : '中文'}</a>
       </span>
     </footer>

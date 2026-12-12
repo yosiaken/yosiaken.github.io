@@ -53,6 +53,13 @@ export const t = {
     allProjects: '全部 project →',
     projectsTitle: '全部 project',
     projectsIntro: '做過、正在做、以及放著不動的 side project。',
+    notes: '筆記',
+    allNotes: '全部筆記 →',
+    notesTitle: '技術筆記',
+    notesIntro: '維運、Drupal 與 AI agent 的踩坑紀錄，寫給下次的自己，也寫給同樣卡住的人。',
+    backToNotes: '全部筆記',
+    noteUpdated: '更新',
+    rssTitle: 'Yosia 的技術筆記',
     now: 'Now',
     updated: '更新於',
     hire: ['機構網站需要長期維運夥伴？我在', '承接 Drupal 升級、主機代管與資安維護。'],
@@ -84,6 +91,13 @@ export const t = {
     allProjects: 'All projects →',
     projectsTitle: 'All projects',
     projectsIntro: 'Things I have built, am building, or have set aside.',
+    notes: 'Notes',
+    allNotes: 'All notes →',
+    notesTitle: 'Notes',
+    notesIntro: 'Lessons from ops, Drupal and AI agents. Most notes are in Chinese for now.',
+    backToNotes: 'All notes',
+    noteUpdated: 'updated',
+    rssTitle: 'Yosia’s notes',
     now: 'Now',
     updated: 'Updated',
     hire: ['Need a long-term partner for an organization’s website? At', 'I handle Drupal upgrades, hosting and security maintenance.'],
@@ -106,6 +120,9 @@ export const t = {
     },
   },
 };
+
+// 文章語言標籤（文章單語，列表上標示）
+export const langName: Record<Lang, string> = { zh: '中文', en: 'English' };
 
 // 同一頁在另一個語言的網址：/projects/ ↔ /en/projects/
 export function altPath(pathname: string, to: Lang): string {

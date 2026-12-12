@@ -30,4 +30,20 @@ const projects = defineCollection({
   }),
 });
 
-export const collections = { projects };
+// 技術筆記：src/content/notes/<slug>.md，檔名就是網址 /notes/<slug>/。
+// 文章單語：lang 標示文章語言，兩個語系的列表都會列出並標示語言。
+const notes = defineCollection({
+  loader: glob({ base: './src/content/notes', pattern: '*.md' }),
+  schema: z.object({
+    title: z.string(),
+    // 列表、meta description、RSS 用的一兩句摘要
+    summary: z.string(),
+    lang: z.enum(['zh', 'en']).default('zh'),
+    date: z.coerce.date(),
+    updated: z.coerce.date().optional(),
+    tags: z.array(z.string()).default([]),
+    draft: z.boolean().default(false),
+  }),
+});
+
+export const collections = { projects, notes };

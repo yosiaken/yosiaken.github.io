@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import NoteList from './NoteList.astro';
+import { getNotes } from '../lib/notes';
+import { t, localPath, type Lang } from '../site';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t[lang];
+const notes = await getNotes();
+---
+<Base lang={lang} title={s.notesTitle} description={s.notesIntro}>
+  <p class="back"><a href={localPath(lang, '/')}>← {s.home}</a></p>
+  <h1 class="label">{s.notesTitle}</h1>
+  <p class="lead">{s.notesIntro} <a href="/rss.xml">RSS</a></p>
+  <NoteList notes={notes} lang={lang} summaries />
+</Base>
+
+<style>
+  .back { font-size: 14px; margin: 0 0 8px; }
+  .back a { color: var(--muted); }
+  .lead { color: var(--muted); margin: 8px 0 32px; }
+</style>
