@@ -1,0 +1,8 @@
+title: GA watcher
+summary: 在本機一次看完多個 GA4 資源的流量趨勢、即時使用者、國家與管道，OAuth 一鍵登入，零相依。
+summary_en: Zero-dependency local dashboard for traffic trends, realtime users, top countries and channels across multiple GA4 properties, with one-click OAuth login.
+type: automation
+featured: true
+date: 2026-12-12
+links:
+  repo: https://github.com/yosiaken/ga-watcher

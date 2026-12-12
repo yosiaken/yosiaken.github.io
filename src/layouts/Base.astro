@@ -1,0 +1,62 @@
+---
+import '../styles/global.css';
+import { site, t, altPath, localPath, type Lang } from '../site';
+
+interface Props {
+  lang: Lang;
+  title?: string;
+  description: string;
+}
+const { lang, title, description } = Astro.props;
+const s = t[lang];
+const fullTitle = title ? `${title} · ${site.name}` : site.name;
+const other = s.otherLang;
+const altHref = altPath(Astro.url.pathname, other);
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!DOCTYPE html>
+<html lang={s.htmlLang}>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{fullTitle}</title>
+  <meta name="description" content={description}>
+  <link rel="canonical" href={canonical}>
+  <link rel="alternate" hreflang={t[other].htmlLang} href={new URL(altHref, Astro.site)}>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content={fullTitle}>
+  <meta property="og:description" content={description}>
+  <meta property="og:url" content={canonical}>
+  <meta property="og:type" content="website">
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="name" href={localPath(lang, '/')}>{site.name}</a>
+      <span class="lang">
+        {lang === 'zh'
+          ? <><b>中</b> / <a href={altHref} hreflang="en" lang="en">EN</a></>
+          : <><a href={altHref} hreflang="zh-Hant" lang="zh-Hant">中</a> / <b>EN</b></>}
+      </span>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer class="site">
+      <span>© {new Date().getFullYear()} {site.name}</span>
+      <span>
+        <a href={site.links.github}>GitHub</a> · <a href={site.links.studio}>Yaton Studio</a> ·
+        <a href={altHref} hreflang={t[other].htmlLang}>{lang === 'zh' ? 'English' : '中文'}</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
+
+<style>
+  header.site { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 40px; }
+  .name { font-weight: 700; font-size: 18px; letter-spacing: .02em; text-decoration: none; }
+  .lang { font-size: 14px; color: var(--muted); }
+  .lang b { color: var(--text); font-weight: 600; }
+  footer.site { margin-top: 80px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+</style>

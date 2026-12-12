@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import ProjectGrid from './ProjectGrid.astro';
+import { getProjects } from '../lib/projects';
+import { t, localPath, type Lang } from '../site';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t[lang];
+const projects = await getProjects();
+---
+<Base lang={lang} title={s.projectsTitle} description={s.projectsIntro}>
+  <p class="back"><a href={localPath(lang, '/')}>← {s.home}</a></p>
+  <p class="lead">{s.projectsIntro}</p>
+  <ProjectGrid projects={projects} lang={lang} heading={s.projectsTitle} headingTag="h1" />
+</Base>
+
+<style>
+  .back { font-size: 14px; margin: 0 0 8px; }
+  .back a { color: var(--muted); }
+  .lead { color: var(--muted); margin: 0 0 32px; }
+</style>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>試做 A：極簡文字型 · yosiaken</title>
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --text: #1f1d1a;
+    --muted: #6b665e;
+    --line: #e6e2da;
+    --accent: #b4532a;
+    --font: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161513; --text: #ebe7e0; --muted: #9a948a; --line: #2c2a26; --accent: #e08a5f; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.75 var(--font); }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 72px 24px 96px; }
+  a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); text-decoration-color: currentColor; }
+  .mock { font-size: 13px; color: var(--muted); border: 1px dashed var(--line); padding: 6px 12px; border-radius: 6px; margin-bottom: 48px; }
+
+  header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 40px; }
+  .name { font-weight: 700; font-size: 18px; letter-spacing: .02em; text-decoration: none; }
+  .lang { font-size: 14px; color: var(--muted); }
+  .lang b { color: var(--text); font-weight: 600; }
+
+  .intro h1 { font-size: 28px; line-height: 1.45; font-weight: 700; margin: 0 0 16px; }
+  .intro p { margin: 0 0 12px; color: var(--muted); }
+  .links { display: flex; gap: 18px; font-size: 15px; margin-top: 20px; }
+
+  section { margin-top: 64px; }
+  h2 { font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 20px; }
+  .more { font-size: 15px; margin-top: 16px; display: inline-block; }
+
+  .proj { list-style: none; margin: 0; padding: 0; }
+  .proj li { padding: 18px 0; border-top: 1px solid var(--line); }
+  .proj li:last-child { border-bottom: 1px solid var(--line); }
+  .proj .top { display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+  .proj .title { font-weight: 600; }
+  .tag { font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 99px; padding: 0 8px; }
+  .proj p { margin: 4px 0 6px; color: var(--muted); font-size: 15px; }
+  .proj .acts { font-size: 14px; display: flex; gap: 14px; }
+
+  .now { margin: 0; padding-left: 1.1em; }
+  .now li { margin: 4px 0; }
+  .stamp { font-size: 13px; color: var(--muted); margin-top: 10px; }
+
+  .notes { list-style: none; margin: 0; padding: 0; }
+  .notes li { display: flex; gap: 16px; padding: 6px 0; }
+  .notes time { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; flex: none; width: 6.5em; padding-top: 2px; }
+
+  .hire { background: color-mix(in srgb, var(--accent) 8%, transparent); border-radius: 10px; padding: 20px 22px; }
+  .hire p { margin: 0; }
+
+  footer { margin-top: 80px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="mock">試做 A：極簡文字型｜內容為假資料，只看版型與氣氛</div>
+
+  <header>
+    <a class="name" href="#">Yosia</a>
+    <span class="lang"><b>中</b> / <a href="#">EN</a></span>
+  </header>
+
+  <div class="intro">
+    <h1>寫 Drupal、管伺服器，<br>把維運的雜事交給 AI agent。</h1>
+    <p>十多年幫機構與 NGO 做網站，現在花不少時間研究怎麼讓 agent 接手例行工作。這裡放我的 side project 和踩坑筆記。</p>
+    <div class="links"><a href="#">GitHub</a><a href="#">RSS</a><a href="#">Yaton Studio</a></div>
+  </div>
+
+  <section>
+    <h2>Side projects</h2>
+    <ul class="proj">
+      <li>
+        <div class="top"><span class="title">台灣空氣品質趨勢</span><span class="tag">資料視覺化</span></div>
+        <p>2011–2025 年的空品監測資料，做成可以逐年、逐站比較的互動研究頁。</p>
+        <div class="acts"><a href="#">Demo</a><a href="#">原始碼</a></div>
+      </li>
+      <li>
+        <div class="top"><span class="title">算清楚</span><span class="tag">AI agent</span></div>
+        <p>台灣生活試算工具站，從選題、開發到上線都由 Claude 自主經營的實驗。</p>
+        <div class="acts"><a href="#">網站</a><a href="#">實驗筆記</a></div>
+      </li>
+      <li>
+        <div class="top"><span class="title">ga-watcher</span><span class="tag">自動化</span></div>
+        <p>在本機一次看完多個網站的 GA4 流量，不必一個個登入後台。</p>
+        <div class="acts"><a href="#">原始碼</a></div>
+      </li>
+      <li>
+        <div class="top"><span class="title">d7-audit</span><span class="tag">Drupal</span></div>
+        <p>掃描 Drupal 7 網站的模組與自訂程式碼，估算升級 Drupal 11 的工作量。</p>
+        <div class="acts"><a href="#">原始碼</a><a href="#">說明</a></div>
+      </li>
+    </ul>
+    <a class="more" href="#">全部 project →</a>
+  </section>
+
+  <section>
+    <h2>Now</h2>
+    <ul class="now">
+      <li>把手上的 Drupal 7 網站逐一排升級時程</li>
+      <li>整理跨專案的維運知識庫，讓不同 agent 都能接手</li>
+      <li>每週做一個小工具，練習從想法到上線的速度</li>
+    </ul>
+    <div class="stamp">更新於 2026-12</div>
+  </section>
+
+  <section>
+    <h2>筆記</h2>
+    <ul class="notes">
+      <li><time>2026-11-28</time><a href="#">Views exposed filter 在 AJAX 下吃不到預設值</a></li>
+      <li><time>2026-11-10</time><a href="#">D7 → D11 移植：先盤點，再談估價</a></li>
+      <li><time>2026-10-22</time><a href="#">Windows 上的 python3 什麼都不做（而且不會報錯）</a></li>
+    </ul>
+    <a class="more" href="#">全部筆記 →</a>
+  </section>
+
+  <section>
+    <div class="hire">
+      <p>機構網站需要長期維運夥伴？我在 <a href="#">Yaton Studio</a> 承接 Drupal 升級、主機代管與資安維護。</p>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Yosia</span>
+    <span><a href="#">GitHub</a> · <a href="#">RSS</a> · <a href="#">English</a></span>
+  </footer>
+</div>
+</body>
+</html>

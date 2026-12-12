@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import ProjectGrid from './ProjectGrid.astro';
+import { getProjects, getFeatured } from '../lib/projects';
+import { site, intro, now, t, localPath, type Lang } from '../site';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t[lang];
+const me = intro[lang];
+const featured = await getFeatured();
+const total = (await getProjects()).length;
+---
+<Base lang={lang} description={me.body}>
+  <div class="intro">
+    <h1>{me.headline[0]}<br>{me.headline[1]}</h1>
+    <p>{me.body}</p>
+    <div class="links">
+      <a href={site.links.github}>GitHub</a>
+      <a href={site.links.studio}>Yaton Studio</a>
+    </div>
+  </div>
+
+  {featured.length > 0 && (
+    <section>
+      <ProjectGrid projects={featured} lang={lang} heading={s.projects} />
+      {total > featured.length && <a class="more" href={localPath(lang, '/projects/')}>{s.allProjects}</a>}
+    </section>
+  )}
+
+  <section>
+    <h2 class="label" style="margin-bottom:20px">{s.now}</h2>
+    <ul class="now">
+      {now[lang].map((item) => <li>{item}</li>)}
+    </ul>
+    <div class="stamp">{s.updated} {now.updated}</div>
+  </section>
+
+  <section>
+    <div class="hire">
+      <p>{s.hire[0]} <a href={site.links.studio}>Yaton Studio</a> {s.hire[1]}</p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .intro h1 { font-size: 28px; line-height: 1.45; font-weight: 700; margin: 0 0 16px; }
+  .intro p { margin: 0 0 12px; color: var(--muted); }
+  .links { display: flex; gap: 18px; font-size: 15px; margin-top: 20px; }
+  .now { margin: 0; padding-left: 1.1em; }
+  .now li { margin: 4px 0; }
+  .stamp { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .hire { background: color-mix(in srgb, var(--accent) 8%, transparent); border-radius: 10px; padding: 20px 22px; }
+  .hire p { margin: 0; }
+  @media (max-width: 560px) { .intro h1 { font-size: 24px; } }
+</style>

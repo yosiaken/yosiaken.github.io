@@ -1,0 +1,7 @@
+title: yosiaken.github.io
+summary: 你正在看的這個網站。Astro 建置、中英雙語，新增一個 side project 只要加一個 YAML 檔。
+summary_en: The site you are looking at. Built with Astro, bilingual, and adding a side project takes one YAML file.
+type: webtool
+date: 2026-12-12
+links:
+  repo: https://github.com/yosiaken/yosiaken.github.io

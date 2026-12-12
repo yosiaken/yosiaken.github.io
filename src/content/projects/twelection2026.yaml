@@ -1,0 +1,10 @@
+title: 2026 九合一選舉結果分析
+title_en: Taiwan 2026 Local Elections Analysis
+summary: 以各投開票所得票數為基礎，從縣市、鄉鎮到村里比較各政黨表現，含候選人查詢、公投與無效票分析。
+summary_en: Polling-station level results of Taiwan's 2026 local elections, compared by party from counties down to villages, with candidate lookup, referendum and invalid-ballot analysis.
+type: dataviz
+featured: true
+date: 2026-11-29
+links:
+  demo: https://yosiaken.github.io/twelection2026/
+  repo: https://github.com/yosiaken/twelection2026

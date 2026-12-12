@@ -1,0 +1,9 @@
+# 待確認：網站網址、是否公開。確認前保持 draft。 date 為暫填。
+title: 算清楚
+title_en: Suan Qing Chu
+summary: 台灣生活試算工具站，從選題、開發到上線都由 Claude 自主經營的實驗。
+summary_en: A site of everyday calculators for Taiwan, run end to end by Claude as an experiment.
+type: agent
+featured: true
+draft: true
+date: 2026-11-01

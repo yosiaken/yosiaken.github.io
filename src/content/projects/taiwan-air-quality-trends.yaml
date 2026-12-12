@@ -1,0 +1,11 @@
+title: 台灣空氣品質趨勢
+title_en: Taiwan Air Quality Trends
+summary: 2011–2025 年空品監測資料，做成可以逐年、逐站比較的互動研究頁。
+summary_en: Interactive look at Taiwan's 2011–2025 air quality monitoring data, by year and by station.
+type: dataviz
+status: active
+featured: true
+date: 2026-12-11
+links:
+  demo: https://yosiaken.github.io/taiwan-air-quality-trends/
+  repo: https://github.com/yosiaken/taiwan-air-quality-trends

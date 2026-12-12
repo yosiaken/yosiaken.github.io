@@ -1,0 +1,48 @@
+---
+import ProjectCover from './ProjectCover.astro';
+import type { Project } from '../lib/projects';
+import { t, type Lang } from '../site';
+
+interface Props { project: Project; lang: Lang }
+const { project, lang } = Astro.props;
+const d = project.data;
+const s = t[lang];
+const title = (lang === 'en' && d.title_en) || d.title;
+const summary = (lang === 'en' && d.summary_en) || d.summary;
+// 英文頁缺英文摘要時，標上原文語言
+const summaryLang = lang === 'en' && !d.summary_en ? 'zh-Hant' : undefined;
+const titleLang = lang === 'en' && !d.title_en && /[一-鿿]/.test(d.title) ? 'zh-Hant' : undefined;
+---
+<article class="card" data-type={d.type}>
+  <ProjectCover type={d.type} />
+  <div class="body">
+    <span class="meta">
+      <span class="type" style={`color:var(--c-${d.type})`}>{s.types[d.type]}</span>
+      {d.status === 'archived' && <span class="badge">{s.archived}</span>}
+      {d.draft && <span class="badge draft">{s.draft}</span>}
+    </span>
+    <h3 lang={titleLang}>{title}</h3>
+    <p lang={summaryLang}>{summary}</p>
+    {(d.links.demo || d.links.repo || d.links.writeup) && (
+      <div class="acts">
+        {d.links.demo && <a href={d.links.demo}>{s.demo}</a>}
+        {d.links.repo && <a href={d.links.repo}>{s.repo}</a>}
+        {d.links.writeup && <a href={d.links.writeup}>{s.writeup}</a>}
+      </div>
+    )}
+  </div>
+</article>
+
+<style>
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; transition: border-color .15s; }
+  .card:hover { border-color: color-mix(in srgb, var(--muted) 50%, var(--line)); }
+  .card[hidden] { display: none; }
+  .body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+  .meta { display: flex; gap: 8px; align-items: center; }
+  .type { font-size: 12px; font-weight: 600; letter-spacing: .04em; }
+  .badge { font-size: 11px; color: var(--muted); border: 1px solid var(--line); border-radius: 99px; padding: 0 7px; line-height: 1.6; }
+  .badge.draft { border-style: dashed; color: var(--accent); }
+  h3 { font-size: 16px; margin: 0; }
+  p { font-size: 14px; line-height: 1.65; color: var(--muted); margin: 0; flex: 1; }
+  .acts { display: flex; gap: 14px; font-size: 14px; margin-top: 8px; }
+</style>
