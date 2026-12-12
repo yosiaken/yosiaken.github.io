@@ -74,3 +74,6 @@ dist/
 # Agent 指引檔（不進版控）
 AGENTS.md
 CLAUDE.md
+
+# 風格試做（只留本機）
+mockups/
