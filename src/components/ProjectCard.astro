@@ -25,9 +25,13 @@ const titleLang = lang === 'en' && !d.title_en && /[一-鿿]/.test(d.title) ? 'z
     <p lang={summaryLang}>{summary}</p>
     {(d.links.demo || d.links.repo || d.links.writeup) && (
       <div class="acts">
-        {d.links.demo && <a href={d.links.demo}>{s.demo}</a>}
-        {d.links.repo && <a href={d.links.repo}>{s.repo}</a>}
-        {d.links.writeup && <a href={d.links.writeup}>{s.writeup}</a>}
+        {[
+          [d.links.demo, s.demo],
+          [d.links.repo, s.repo],
+          [d.links.writeup, s.writeup],
+        ].filter(([href]) => href).map(([href, label]) => (
+          <a href={href} target="_blank" rel="noopener noreferrer">{label}<span class="sr-only">{s.newTab}</span></a>
+        ))}
       </div>
     )}
   </div>
@@ -45,4 +49,6 @@ const titleLang = lang === 'en' && !d.title_en && /[一-鿿]/.test(d.title) ? 'z
   h3 { font-size: 16px; margin: 0; }
   p { font-size: 14px; line-height: 1.65; color: var(--muted); margin: 0; flex: 1; }
   .acts { display: flex; gap: 14px; font-size: 14px; margin-top: 8px; }
+  /* 只給螢幕閱讀器念的「另開新視窗」提示 */
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 </style>

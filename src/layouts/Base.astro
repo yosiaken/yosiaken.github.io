@@ -13,12 +13,23 @@ const fullTitle = title ? `${title} · ${site.name}` : site.name;
 const other = s.otherLang;
 const altHref = altPath(Astro.url.pathname, other);
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const gtmId = import.meta.env.PROD ? site.gtmId : '';
 ---
 <!DOCTYPE html>
 <html lang={s.htmlLang}>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {gtmId && (
+    <script is:inline define:vars={{ gtmId }}>
+      // Google Tag Manager（官方標準安裝碼）
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer',gtmId);
+    </script>
+  )}
   <title>{fullTitle}</title>
   <meta name="description" content={description}>
   <link rel="canonical" href={canonical}>
@@ -28,15 +39,31 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <meta property="og:description" content={description}>
   <meta property="og:url" content={canonical}>
   <meta property="og:type" content="website">
+  <script is:inline>
+    // 在畫面出來前套用使用者存過的選擇，避免閃一下另一種顏色
+    try {
+      const saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
 </head>
 <body>
+  {gtmId && (
+    <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${gtmId}`} height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  )}
   <div class="wrap">
     <header class="site">
       <a class="name" href={localPath(lang, '/')}>{site.name}</a>
-      <span class="lang">
-        {lang === 'zh'
-          ? <><b>中</b> / <a href={altHref} hreflang="en" lang="en">EN</a></>
-          : <><a href={altHref} hreflang="zh-Hant" lang="zh-Hant">中</a> / <b>EN</b></>}
+      <span class="tools">
+        <span class="lang">
+          {lang === 'zh'
+            ? <><b>中</b> / <a href={altHref} hreflang="en" lang="en">EN</a></>
+            : <><a href={altHref} hreflang="zh-Hant" lang="zh-Hant">中</a> / <b>EN</b></>}
+        </span>
+        <button type="button" class="theme" aria-label={s.toggleTheme} title={s.toggleTheme} aria-pressed="false">
+          <svg class="moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg>
+        </button>
       </span>
     </header>
     <main>
@@ -50,11 +77,32 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       </span>
     </footer>
   </div>
+  <script>
+    // 深色模式開關：沒選過時跟系統；按下後存起來，之後每頁都沿用
+    const root = document.documentElement;
+    const btn = document.querySelector<HTMLButtonElement>('button.theme');
+    const media = matchMedia('(prefers-color-scheme: dark)');
+    const isDark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : media.matches);
+    const sync = () => btn?.setAttribute('aria-pressed', String(isDark()));
+    sync();
+    media.addEventListener('change', sync);
+    btn?.addEventListener('click', () => {
+      const next = isDark() ? 'light' : 'dark';
+      root.dataset.theme = next;
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      sync();
+    });
+  </script>
 </body>
 </html>
 
 <style>
-  header.site { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 40px; }
+  header.site { display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; }
+  .tools { display: flex; align-items: center; gap: 14px; }
+  .theme { display: grid; place-items: center; width: 32px; height: 32px; padding: 0; border: 1px solid var(--line); border-radius: 99px; background: none; color: var(--muted); cursor: pointer; }
+  .theme:hover { color: var(--text); border-color: var(--muted); }
+  .theme .sun { display: var(--show-sun); }
+  .theme .moon { display: var(--show-moon); }
   .name { font-weight: 700; font-size: 18px; letter-spacing: .02em; text-decoration: none; }
   .lang { font-size: 14px; color: var(--muted); }
   .lang b { color: var(--text); font-weight: 600; }

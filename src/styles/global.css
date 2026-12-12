@@ -11,11 +11,23 @@
   --c-dataviz: #c8506a;
   --c-drupal: #2f6fb8;
   --font: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --show-sun: none; --show-moon: block;
+  color-scheme: light;
+}
+/* 深色：使用者手動選了深色，或沒選過且系統是深色。
+   兩段內容相同，改色時要一起改。 */
+:root[data-theme="dark"] {
+  --bg: #161513; --card: #1e1c19; --text: #ebe7e0; --muted: #9a948a; --line: #2c2a26; --accent: #e08a5f;
+  --c-webtool: #a98ae0; --c-automation: #e0aa4a; --c-agent: #5cc28a; --c-dataviz: #e57a90; --c-drupal: #6aa5e8;
+  --show-sun: block; --show-moon: none;
+  color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #161513; --card: #1e1c19; --text: #ebe7e0; --muted: #9a948a; --line: #2c2a26; --accent: #e08a5f;
     --c-webtool: #a98ae0; --c-automation: #e0aa4a; --c-agent: #5cc28a; --c-dataviz: #e57a90; --c-drupal: #6aa5e8;
+    --show-sun: block; --show-moon: none;
+    color-scheme: dark;
   }
 }
 * { box-sizing: border-box; }

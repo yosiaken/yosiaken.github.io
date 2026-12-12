@@ -8,6 +8,8 @@ export const site = {
     github: 'https://github.com/yosiaken',
     studio: 'https://yosia.net',
   },
+  // Google Tag Manager 容器 ID；只在正式建置輸出，本機開發不載入
+  gtmId: 'GTM-NMMDMD67',
 };
 
 // 自我介紹（待確認：目前是暫擬的文字）
@@ -57,6 +59,8 @@ export const t = {
     repo: '原始碼',
     writeup: '說明',
     home: '首頁',
+    toggleTheme: '切換深色模式',
+    newTab: '（另開新視窗）',
     types: {
       webtool: '網頁工具',
       automation: '自動化',
@@ -83,6 +87,8 @@ export const t = {
     repo: 'Source',
     writeup: 'Write-up',
     home: 'Home',
+    toggleTheme: 'Toggle dark mode',
+    newTab: ' (opens in a new tab)',
     types: {
       webtool: 'Web tool',
       automation: 'Automation',
