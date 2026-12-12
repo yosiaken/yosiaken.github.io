@@ -43,6 +43,9 @@ export const now = {
 export const t = {
   zh: {
     htmlLang: 'zh-Hant',
+    ogLocale: 'zh_TW',
+    homeTitle: 'Yosia｜Drupal 與 AI agent 開發者',
+    ogImageAlt: 'Yosia：Drupal、伺服器、AI agent 與 side project',
     otherLang: 'en' as Lang,
     projects: 'Side projects',
     allProjects: '全部 project →',
@@ -71,6 +74,9 @@ export const t = {
   },
   en: {
     htmlLang: 'en',
+    ogLocale: 'en_US',
+    homeTitle: 'Yosia — Drupal & AI agent developer',
+    ogImageAlt: 'Yosia: Drupal, servers, AI agents and side projects',
     otherLang: 'zh' as Lang,
     projects: 'Side projects',
     allProjects: 'All projects →',
