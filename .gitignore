@@ -70,3 +70,7 @@ dist/
 
 # Claude Code 本機設定（不進版控）
 .claude/
+
+# Agent 指引檔（不進版控）
+AGENTS.md
+CLAUDE.md
