@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!-- 數據研究單頁範本。複製到 public/research/<slug>/index.html，再把【】換掉。
+     已有現成 HTML 時，把 <head> 的 meta、頁首連結、「資料與限制」搬過去即可。 -->
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // Google Tag Manager：只在正式網域載入，本機預覽不計入。ID 同 src/site.ts 的 gtmId
+    if (location.hostname === 'yosiaken.github.io') {
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-NMMDMD67');
+    }
+  </script>
+  <title>【標題】 · Yosia</title>
+  <meta name="description" content="【摘要】">
+  <meta name="author" content="Yosia">
+  <!-- listed: false 的研究若也不想被搜尋引擎收錄，取消下一行註解 -->
+  <!-- <meta name="robots" content="noindex"> -->
+  <link rel="canonical" href="https://yosiaken.github.io/research/【slug】/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <!-- 社群分享預覽。有專屬圖時放同資料夾的 og.png（1200×630），網址要寫完整 -->
+  <meta property="og:site_name" content="Yosia">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="【標題】">
+  <meta property="og:description" content="【摘要】">
+  <meta property="og:url" content="https://yosiaken.github.io/research/【slug】/">
+  <meta property="og:image" content="https://yosiaken.github.io/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root { --bg: #fbfaf7; --text: #1f1d1a; --muted: #6b665e; --line: #e6e2da; --accent: #b4532a; color-scheme: light; }
+    @media screen and (prefers-color-scheme: dark) {
+      :root { --bg: #161513; --text: #ebe7e0; --muted: #9a948a; --line: #2c2a26; --accent: #e08a5f; color-scheme: dark; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.75 "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 40px 24px 96px; }
+    a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
+    a:hover { color: var(--accent); }
+    nav, .meta, footer { font-size: 14px; color: var(--muted); }
+    h1 { font-size: 28px; line-height: 1.45; margin: 32px 0 6px; }
+    h2 { font-size: 20px; margin: 48px 0 12px; }
+    img, svg, canvas { max-width: 100%; }
+    .scroll { overflow-x: auto; }
+    footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line); }
+    .print-only { display: none; }
+    /* 列印／PDF：固定淺色，隱藏導覽與下載連結，圖表和表格列不跨頁切開 */
+    @page { size: A4; margin: 16mm; }
+    @media print {
+      body { font-size: 11pt; background: none; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .wrap { max-width: none; padding: 0; }
+      nav, .pdf, footer a { display: none; }
+      .print-only { display: inline; }
+      .scroll { overflow: visible; }
+      h1, h2, h3 { break-after: avoid; }
+      figure, img, svg, canvas, tr { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav><a href="/">Yosia</a> · <a href="/research/">數據研究</a></nav>
+    <main>
+      <h1>【標題】</h1>
+      <!-- 不提供 PDF 就刪掉連結；要提供就跑 node scripts/research-pdf.mjs 【slug】 -->
+      <p class="meta">【YYYY-MM-DD】<span class="pdf"> · <a href="【slug】.pdf" download>下載 PDF</a></span></p>
+      <p>【一段話先講結論】</p>
+
+      <h2>【圖表或分析】</h2>
+      <p>【內容。寬表格包在 class="scroll" 的 div 裡】</p>
+
+      <h2>資料與限制</h2>
+      <ul>
+        <li>資料來源：【名稱與連結】</li>
+        <li>資料期間與擷取日期：【】</li>
+        <li>計算方式：【】</li>
+        <li>這份資料不能說明什麼：【】</li>
+      </ul>
+    </main>
+    <footer>© Yosia <a href="/">· 回首頁</a><span class="print-only">· 網頁版：https://yosiaken.github.io/research/【slug】/</span></footer>
+  </div>
+</body>
+</html>

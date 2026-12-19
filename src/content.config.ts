@@ -46,4 +46,18 @@ const notes = defineCollection({
   }),
 });
 
-export const collections = { projects, notes };
+// 議題數據研究：每篇是一份獨立 HTML，放 public/research/<slug>/index.html（原樣輸出）；
+// 這裡的 src/content/research/<slug>.yaml 只記列表要用的資料，檔名要和資料夾同名。
+const research = defineCollection({
+  loader: glob({ base: './src/content/research', pattern: '*.{yaml,yml}' }),
+  schema: z.object({
+    title: z.string(),
+    summary: z.string(),
+    lang: z.enum(['zh', 'en']).default('zh'),
+    date: z.coerce.date(),
+    // false：不列在首頁、列表與 sitemap，但網址照樣公開，repo 裡也看得到，不是保密
+    listed: z.boolean().default(true),
+  }),
+});
+
+export const collections = { projects, notes, research };

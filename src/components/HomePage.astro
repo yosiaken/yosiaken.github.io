@@ -4,6 +4,7 @@ import ProjectGrid from './ProjectGrid.astro';
 import NoteList from './NoteList.astro';
 import { getProjects, getFeatured } from '../lib/projects';
 import { getNotes } from '../lib/notes';
+import { getResearch } from '../lib/research';
 import { site, intro, now, t, localPath, type Lang } from '../site';
 
 interface Props { lang: Lang }
@@ -15,6 +16,7 @@ const total = (await getProjects()).length;
 // 最新筆記：最多 5 篇，沒有文章時整塊不顯示；列表頁有摘要與 RSS，所以一律放連結
 const notes = await getNotes();
 const latestNotes = notes.slice(0, 5);
+const latestResearch = (await getResearch()).slice(0, 3);
 ---
 <Base lang={lang} description={me.body}>
   <div class="intro">
@@ -40,6 +42,14 @@ const latestNotes = notes.slice(0, 5);
     </ul>
     <div class="stamp">{s.updated} {now.updated}</div>
   </section>
+
+  {latestResearch.length > 0 && (
+    <section>
+      <h2 class="label" style="margin-bottom:20px">{s.research}</h2>
+      <NoteList notes={latestResearch} lang={lang} />
+      <a class="more" href={localPath(lang, '/research/')}>{s.allResearch}</a>
+    </section>
+  )}
 
   {latestNotes.length > 0 && (
     <section>

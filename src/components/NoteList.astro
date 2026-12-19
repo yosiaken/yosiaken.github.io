@@ -1,20 +1,21 @@
 ---
-// 筆記列表：首頁「最新筆記」與 /notes/ 共用。文章語言和頁面語言不同時加上語言標示。
-import { notePath, formatDate, type Note } from '../lib/notes';
+// 文章列表：筆記與數據研究共用（首頁區塊、/notes/、/research/）。文章語言和頁面語言不同時加上語言標示。
+import { formatDate, type Note } from '../lib/notes';
+import type { Research } from '../lib/research';
 import { t, langName, type Lang } from '../site';
 
-interface Props { notes: Note[]; lang: Lang; summaries?: boolean }
+interface Props { notes: (Note | Research)[]; lang: Lang; summaries?: boolean }
 const { notes, lang, summaries = false } = Astro.props;
 const s = t[lang];
 ---
 <ul class="notes">
   {notes.map((n) => (
     <li>
-      <a class="title" href={notePath(n)} hreflang={n.data.lang === 'zh' ? 'zh-Hant' : 'en'}>{n.data.title}</a>
+      <a class="title" href={`/${n.collection}/${n.id}/`} hreflang={n.data.lang === 'zh' ? 'zh-Hant' : 'en'}>{n.data.title}</a>
       <span class="meta">
         <time datetime={formatDate(n.data.date)}>{formatDate(n.data.date)}</time>
         {n.data.lang !== lang && <span class="lang">{langName[n.data.lang]}</span>}
-        {n.data.draft && <span class="lang">{s.draft}</span>}
+        {'draft' in n.data && n.data.draft && <span class="lang">{s.draft}</span>}
       </span>
       {summaries && <p lang={n.data.lang === 'zh' ? 'zh-Hant' : 'en'}>{n.data.summary}</p>}
     </li>

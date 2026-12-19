@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // Google Tag Manager：只在正式網域載入，本機預覽不計入。ID 同 src/site.ts 的 gtmId
+    if (location.hostname === 'yosiaken.github.io') {
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-NMMDMD67');
+    }
+  </script>
+<title>移工依賴與制度比較 · Yosia</title>
+<meta name="description" content="跨國比較移工依賴、人口老化、產業需求、照護模式、勞動條件與犯罪統計，並標明各國統計口徑差異。">
+<meta name="author" content="Yosia">
+<link rel="canonical" href="https://yosiaken.github.io/research/migrant-labour-dependence/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="Yosia">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="移工依賴與制度比較">
+<meta property="og:description" content="跨國比較移工依賴、人口老化、產業需求、照護模式、勞動條件與犯罪統計，並標明各國統計口徑差異。">
+<meta property="og:url" content="https://yosiaken.github.io/research/migrant-labour-dependence/">
+<meta property="og:image" content="https://yosiaken.github.io/research/migrant-labour-dependence/cover-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="《移工依賴與制度比較》報告圖卡，呈現馬來西亞、台灣與新加坡人口金字塔及台灣關鍵數字">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:light;--ink:#17303a;--muted:#52666e;--teal:#0a5c68;--teal-dark:#07434c;--orange:#d9822b;--paper:#f7f4ee;--card:#fff;--line:#d8d0c2;--soft:#edf3f3;--warn:#fff4e5;--radius:16px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+a{color:var(--teal-dark);text-underline-offset:.18em}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:1rem;top:-5rem;background:#fff;padding:.6rem 1rem;z-index:20}.skip:focus{top:1rem}
+.hero{border-top:10px solid var(--orange);background:linear-gradient(135deg,#fffaf1,#edf3f3)}
+.site-nav{max-width:1240px;margin:auto;padding:1rem 1.25rem 0;font-size:.94rem;color:var(--muted)}.print-only{display:none}
+.hero-inner{max-width:1240px;margin:auto;padding:3.5rem 1.25rem 2.5rem;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:3rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--teal);color:#fff;border-radius:999px;padding:.15rem .8rem;font-weight:700;font-size:.92rem}
+h1{font-family:"Noto Serif TC","Songti TC",serif;font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.12;margin:.7rem 0 .5rem;letter-spacing:.02em}
+.subtitle{font-size:clamp(1.15rem,2.4vw,1.55rem);line-height:1.55;margin:.4rem 0 1.2rem}
+.meta{color:var(--muted);margin:.3rem 0}.hero-note{max-width:46rem}
+.actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}.button{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-weight:750;padding:.72rem 1.15rem;border-radius:999px}.button.secondary{background:#fff;color:var(--teal-dark);border:2px solid var(--teal)}
+.hero figure{margin:0}.hero img{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:0 16px 40px #17303a22}
+.keystats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}.keystat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem}.keystat strong{display:block;font-family:"Noto Serif TC",serif;font-size:2rem;color:var(--teal);line-height:1.2}.keystat span{color:var(--muted);font-size:.95rem}
+.layout{max-width:1240px;margin:auto;padding:2rem 1.25rem 4rem;display:grid;grid-template-columns:240px minmax(0,1fr);gap:2.5rem;align-items:start}
+nav.toc{position:sticky;top:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem}nav.toc h2{font-size:1.05rem;margin:.1rem 0 .6rem}nav.toc ol{margin:0;padding-left:0;list-style:none}nav.toc li{margin:.38rem 0}nav.toc a{text-decoration:none}nav.toc a:hover{text-decoration:underline}
+main{min-width:0}section{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.25rem,3vw,2.4rem);margin:0 0 1.5rem;scroll-margin-top:1rem}
+h2{font-family:"Noto Serif TC","Songti TC",serif;font-size:clamp(1.75rem,3.5vw,2.45rem);line-height:1.3;margin:.1rem 0 1.1rem;padding-bottom:.65rem;border-bottom:3px solid var(--orange)}
+h3{font-size:1.28rem;line-height:1.45;margin:1.8rem 0 .55rem;color:var(--teal-dark)}p{margin:.75rem 0}ul,ol{padding-left:1.45rem}li{margin:.45rem 0}.lead{font-size:1.08rem}.small,.fig-note{font-size:.94rem;color:var(--muted);line-height:1.65}.callout{background:var(--soft);border-left:5px solid var(--teal);border-radius:10px;padding:1rem 1.15rem;margin:1.2rem 0}.warn{background:var(--warn);border-left-color:var(--orange)}
+.table-wrap{position:relative;overflow-x:auto;margin:1.2rem 0;border:1px solid var(--line);border-radius:12px}table{border-collapse:collapse;width:100%;min-width:640px;background:#fff;font-size:.96rem}caption{text-align:left;font-weight:750;padding:.8rem 1rem;background:var(--soft)}th,td{padding:.62rem .65rem;overflow-wrap:anywhere;border-top:1px solid #e3ddd2;vertical-align:top;text-align:left}thead th{background:var(--teal);color:#fff;border-top:0}tbody th{font-weight:750}tbody tr:nth-child(even){background:#f7f9f9}.num{text-align:right;font-variant-numeric:tabular-nums}td.num,th.num{text-align:right}
+figure.chart{margin:1.4rem 0}figure.chart img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:12px}figcaption{margin-top:.65rem}
+.bars{display:grid;gap:.42rem;margin:1rem 0}.bar-row{display:grid;grid-template-columns:8.5rem minmax(120px,1fr) 4.2rem;gap:.7rem;align-items:center}.bar-label{text-align:right;font-weight:650}.bar-track{height:1.35rem;background:#e9e4da;border-radius:4px;overflow:hidden}.bar-fill{height:100%;background:var(--teal)}.bar-fill.red{background:#bd5a55}.bar-fill.orange{background:var(--orange)}.bar-value{font-variant-numeric:tabular-nums;font-weight:700}.two-charts{display:grid;grid-template-columns:1fr 1fr;gap:2rem}.two-charts h3{text-align:center}
+.cite{font-size:.88em;text-decoration:none;white-space:nowrap}.cite:hover{text-decoration:underline}
+.sources{padding-left:2rem}.sources li{margin:0 0 1rem;overflow-wrap:anywhere;scroll-margin-top:1rem}.sources .back{font-size:.9rem;margin-left:.4rem;white-space:nowrap}
+.matrix td{text-align:center;font-size:1.25rem}.matrix th:first-child{text-align:left}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+footer{max-width:1240px;margin:auto;padding:0 1.25rem 3rem;color:var(--muted)}
+@media(max-width:860px){h1{font-size:2.35rem}.hero-inner{grid-template-columns:1fr;gap:1.6rem;padding-top:2.2rem}.hero img{max-height:560px}.layout{display:block;padding-top:1rem}nav.toc{top:0;z-index:10;margin-bottom:1rem;padding:.75rem 1rem}nav.toc ol{display:flex;gap:.9rem;overflow-x:auto;padding:.2rem 0 .45rem;list-style:none;white-space:nowrap}nav.toc li{margin:0}.two-charts{grid-template-columns:1fr}.keystats{grid-template-columns:1fr}.bar-row{grid-template-columns:6.8rem minmax(90px,1fr) 3.7rem;gap:.45rem}body{font-size:16px}section{padding:1.15rem}}
+@page{size:A4;margin:15mm}
+@media print{body{background:#fff;font-size:10.5pt;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.site-nav,nav.toc,.actions,.skip,.back,.screen-only{display:none!important}.print-only{display:inline}
+.hero{background:none}.hero-inner,.layout,footer{max-width:none;padding-left:0;padding-right:0}.layout{display:block}
+section{border:0;padding:0 0 1rem;break-inside:auto}.hero img{max-height:150mm}a{color:inherit}
+.keystats{grid-template-columns:repeat(3,1fr)}.two-charts{grid-template-columns:1fr 1fr;gap:1rem}.two-charts .bar-row{grid-template-columns:4rem minmax(40px,1fr) 3.2rem}
+.table-wrap{overflow:visible}table{min-width:0;font-size:8.5pt}th,td{padding:.35rem .4rem}
+tbody th{white-space:nowrap}tbody th .small{font-size:7.5pt}thead th{white-space:normal}thead th:first-child{min-width:4.5em}
+h2,h3,caption,thead{break-after:avoid}tbody tr:first-child{break-before:avoid}tr,figure.chart,.callout:not(:has(table)),.bars,.sources li{break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="hero">
+ <nav class="site-nav" aria-label="網站"><a href="/">Yosia</a> · <a href="/research/">數據研究</a></nav>
+ <div class="hero-inner">
+  <div>
+   <span class="eyebrow">比較研究報告</span>
+   <h1>移工依賴與制度比較</h1>
+   <p class="subtitle">人口老化、產業需求、照護模式、勞動條件與犯罪統計的跨國分析</p>
+   <p class="meta">Yosia 整理（AI 協助）｜報告日期：2026 年 12 月 20 日｜資料查閱日期：2026 年 12 月 20 日</p>
+   <p class="hero-note">各國「外籍工作者」定義並不一致，百分比均盡量標示年份與口徑，不把不同口徑硬排成精確名次。文內編號引用對應文末資料來源。</p>
+   <div class="keystats" aria-label="報告關鍵數字">
+    <div class="keystat"><strong>95%</strong><span>卡達外籍者占勞動力（2025）</span></div>
+    <div class="keystat"><strong>7.2%</strong><span>台灣移工對本國籍勞動力（2025）</span></div>
+    <div class="keystat"><strong>約八成</strong><span>台灣移工集中於製造與家庭照護</span></div>
+   </div>
+   <div class="actions"><a class="button" href="migrant-labour-dependence.pdf" download>下載 PDF 報告</a><a class="button secondary" href="#summary">閱讀執行摘要</a></div>
+  </div>
+  <figure><img src="cover-card.png" width="1200" height="630" alt="《移工依賴與制度比較》圖卡：馬來西亞、台灣、新加坡人口金字塔形狀對照；台灣移工對本國籍勞動力 7.2%、約八成集中在製造與家庭照護、家庭看護／幫傭約 21 萬人"></figure>
+ </div>
+</header>
+<div class="layout">
+<nav class="toc" aria-label="報告目錄">
+ <h2>目錄</h2>
+ <ol>
+  <li><a href="#summary">執行摘要</a></li>
+  <li><a href="#method">目錄與方法</a></li>
+  <li><a href="#chapter-1">1 如何衡量依賴</a></li>
+  <li><a href="#chapter-2">2 全球與亞洲依賴梯隊</a></li>
+  <li><a href="#chapter-3">3 亞洲制度對照</a></li>
+  <li><a href="#chapter-4">4 經濟水準相近國家</a></li>
+  <li><a href="#chapter-5">5 勞動條件比較</a></li>
+  <li><a href="#chapter-6">6 犯罪統計</a></li>
+  <li><a href="#chapter-7">7 總結論</a></li>
+  <li><a href="#sources">資料來源與口徑註記</a></li>
+ </ol>
+</nav>
+<main id="main">
+<section id="summary" aria-labelledby="summary-title">
+<h2 id="summary-title">執行摘要</h2>
+<p>台灣對外籍勞工的整體依賴，在全球與亞洲都不算高，在經濟水準相近國家中也偏低；但依賴高度集中在製造業、家庭照護與四個來源國。2025 年台灣移工人數對本國籍勞動力為 7.2%，高於日本 3.7% 與南韓較廣口徑約 3.8%，低於西班牙 14.1%、義大利 10.5% 與捷克約 18–22%。<a class="cite" id="cite-2-1" href="#source-2" aria-label="資料來源 2">[2]</a><a class="cite" id="cite-13-1" href="#source-13" aria-label="資料來源 13">[13]</a><a class="cite" id="cite-16-1" href="#source-16" aria-label="資料來源 16">[16]</a><a class="cite" id="cite-19-1" href="#source-19" aria-label="資料來源 19">[19]</a><a class="cite" id="cite-20-1" href="#source-20" aria-label="資料來源 20">[20]</a><a class="cite" id="cite-23-1" href="#source-23" aria-label="資料來源 23">[23]</a> 然而台灣製造業移工約達製造業本國受僱人數 19%，製造業與家庭看護／幫傭合計約占移工八成，整體比例會低估部門依賴。<a class="cite" id="cite-9-1" href="#source-9" aria-label="資料來源 9">[9]</a><a class="cite" id="cite-10-1" href="#source-10" aria-label="資料來源 10">[10]</a></p>
+<p>全球極端值在海灣。2025 年外籍者占勞動力，卡達 95%、阿聯酋 90%、科威特 85%、巴林 78%、阿曼 77%、沙烏地阿拉伯 76%。新加坡 40.2% 是亞洲另一高點。<a class="cite" id="cite-1-1" href="#source-1" aria-label="資料來源 1">[1]</a><a class="cite" id="cite-2-2" href="#source-2" aria-label="資料來源 2">[2]</a></p>
+<p>需求面分兩型：老化驅動與非老化驅動。2025 年中位年齡日本 49.8 歲、義大利 48.2 歲、香港 47.4 歲、台灣 44.8 歲，65 歲以上占比 20–30%，照護與勞動年齡人口縮小是共同壓力；馬來西亞中位僅 31.0 歲、65 歲以上 8.0%，卻大量使用移工，顯示薪資、產業與本地勞動供給比老化更關鍵。新加坡總人口中位 36.2 歲是被非居民拉低，居民中位其實 43.2 歲。<a class="cite" id="cite-53-1" href="#source-53" aria-label="資料來源 53">[53]</a><a class="cite" id="cite-62-1" href="#source-62" aria-label="資料來源 62">[62]</a><a class="cite" id="cite-63-1" href="#source-63" aria-label="資料來源 63">[63]</a></p>
+<p>來源結構由鄰近、語言歷史與制度名單決定。亞洲七地中，泰國近八成來自緬甸、香港家事工 97.5% 來自菲律賓與印尼、台灣鎖定四國；新加坡來源最分散但官方不公布國籍占比，日本、南韓另有族裔與歷史連結。<a class="cite" id="cite-7-1" href="#source-7" aria-label="資料來源 7">[7]</a><a class="cite" id="cite-9-2" href="#source-9" aria-label="資料來源 9">[9]</a><a class="cite" id="cite-45-1" href="#source-45" aria-label="資料來源 45">[45]</a><a class="cite" id="cite-50-1" href="#source-50" aria-label="資料來源 50">[50]</a></p>
+<p>薪資差距普遍存在，工作高度集中。同級六國原始薪資差距多在約 25–35%；台灣製造業產業移工總薪資約為本勞 61.6%，差距約 38.4%，屬偏大一端，家庭看護又不適用最低工資。東亞以製造為核心、南歐以旅宿農業營建與家庭照護為主。<a class="cite" id="cite-11-1" href="#source-11" aria-label="資料來源 11">[11]</a><a class="cite" id="cite-12-1" href="#source-12" aria-label="資料來源 12">[12]</a><a class="cite" id="cite-15-1" href="#source-15" aria-label="資料來源 15">[15]</a><a class="cite" id="cite-17-1" href="#source-17" aria-label="資料來源 17">[17]</a><a class="cite" id="cite-24-1" href="#source-24" aria-label="資料來源 24">[24]</a></p>
+<p>日韓照護需求不低，低的是住家外籍看護。台灣以約 21 萬名家庭看護／幫傭填補公共長照的時數與夜間缺口；日本、南韓以長照保險購買本國照服員的分段服務與機構照護。粗算每 100 名 65 歲以上人口的照護人力，三國量級相近、組成不同（見<a href="#care-models">照護模式一節</a>）。<a class="cite" id="cite-64-1" href="#source-64" aria-label="資料來源 64">[64]</a><a class="cite" id="cite-65-1" href="#source-65" aria-label="資料來源 65">[65]</a><a class="cite" id="cite-68-1" href="#source-68" aria-label="資料來源 68">[68]</a><a class="cite" id="cite-71-1" href="#source-71" aria-label="資料來源 71">[71]</a></p>
+<p>勞動條件的核心差別是身分自由。歐洲三國較能換雇主、長期居留與帶家人；東亞三國多綁雇主與產業。台灣最突出短板是家事工未納入勞動基準法、招募債務與換雇主限制。</p>
+<p>犯罪統計不能直接標籤化。十地多為外國籍、訪客或非居民口徑而非移工專屬，嫌疑、逮捕、定罪與在囚不可混比。台灣、南韓與新加坡（粗算）紀錄上的外籍被捕／嫌疑率低於本國人或居民；馬來西亞、香港、泰國的公開數字主要受移民執法、訪客流量與身分定義支配，不能據此排名。<a class="cite" id="cite-25-1" href="#source-25" aria-label="資料來源 25">[25]</a><a class="cite" id="cite-26-1" href="#source-26" aria-label="資料來源 26">[26]</a><a class="cite" id="cite-52-1" href="#source-52" aria-label="資料來源 52">[52]</a><a class="cite" id="cite-53-2" href="#source-53" aria-label="資料來源 53">[53]</a><a class="cite" id="cite-55-1" href="#source-55" aria-label="資料來源 55">[55]</a><a class="cite" id="cite-58-1" href="#source-58" aria-label="資料來源 58">[58]</a><a class="cite" id="cite-60-1" href="#source-60" aria-label="資料來源 60">[60]</a></p>
+<div class="callout"><strong>一句話結論：</strong>台灣的問題不是「移工比例特別高」，而是「比例不高、集中度很高、身分綁定很強」；改革重點因此應放在家事工同等保護、降低招募債務、放寬換雇主，以及可行的長期居留與家庭生活路徑。</div>
+</section>
+<section id="method" aria-labelledby="method-title">
+<h2 id="method-title">目錄與方法：先講清楚口徑</h2>
+<ol>
+<li><a href="#chapter-1">如何衡量依賴：兩組對照</a></li>
+<li><a href="#chapter-2">全球與亞洲依賴梯隊</a></li>
+<li><a href="#chapter-3">亞洲制度對照：人口結構與移工來源</a></li>
+<li><a href="#chapter-4">與台灣經濟水準相近國家：人口、比例、薪資、工作、照護與來源</a></li>
+<li><a href="#chapter-5">勞動條件比較</a></li>
+<li><a href="#chapter-6">犯罪統計</a></li>
+<li><a href="#chapter-7">總結論</a></li>
+<li><a href="#sources">資料來源與口徑註記</a></li>
+</ol>
+</section>
+<section id="chapter-1" aria-labelledby="chapter-1-title">
+<h2 id="chapter-1-title">1 如何衡量依賴：兩組對照</h2>
+<h3>1.1 沒有單一官方「依賴指數」</h3>
+<p>國際上沒有一個公認的「外籍勞工依賴指數」。最常用、也最接近勞動市場依賴的指標，是外籍工作者占總勞動力或總就業的比例。它回答的是：每 100 名工作者中，有多少不是本國公民或本國出生者。</p>
+<p>另一個常見排行是國際移民占總人口比例，但它包含永久移民、家屬與難民，不等於勞動依賴。2024 年聯合國國際移民存量口徑下，卡達 76.7%、阿聯酋 74.0%、摩納哥 70.2%、列支敦斯登 69.4%、科威特 67.3%。<a class="cite" id="cite-3-1" href="#source-3" aria-label="資料來源 3">[3]</a> 這些數字說明人口組成，不直接說明誰在工作。</p>
+<h3>1.2 為什麼不能硬排名</h3>
+<ul>
+<li><strong>分子不同：</strong>合法工作許可、社保登記者、外國籍就業者、外國出生就業者、就業關係筆數，彼此不等同。</li>
+<li><strong>身分不同：</strong>有些含永久居民、難民、歐盟自由移動者、留學生打工；有些只算限業限期移工。</li>
+<li><strong>無證者處理不同：</strong>登記數字通常低估實際人數，含無證估計又帶有模型誤差。</li>
+<li><strong>分母不同：</strong>台灣 7.2% 是移工對「本國籍勞動力」；新加坡 40.2% 是外籍工作者對「總勞動力」；汶萊 55% 只算私人部門。<a class="cite" id="cite-2-3" href="#source-2" aria-label="資料來源 2">[2]</a></li>
+</ul>
+<h3>1.3 兩組對照，先分清楚</h3>
+<p>本報告有兩組比較，不要混讀。亞洲制度對照組（新加坡、馬來西亞、香港、泰國、台灣、日本、南韓，第 3 章）看區域制度、人口結構與來源，不代表所得相近。所得同級組（台灣、西班牙、義大利、捷克、南韓、日本，第 4 章）以 2025 年名目人均 GDP 選取。台灣、日本、南韓在兩組都出現，金字塔各列一次以便組內比較，資料與尺度相同。<a class="cite" id="cite-8-1" href="#source-8" aria-label="資料來源 8">[8]</a><a class="cite" id="cite-62-2" href="#source-62" aria-label="資料來源 62">[62]</a></p>
+<div class="callout"><strong>閱讀原則：</strong>本報告用「梯隊」與區間呈現跨國差異；同表並列時，百分比旁標年份與定義。差距在幾個百分點內、口徑又不同者，不宣稱精確名次。</div>
+</section>
+
+<section id="chapter-2" aria-labelledby="chapter-2-title">
+<h2 id="chapter-2-title">2 全球與亞洲依賴梯隊：海灣六國是另一個量級</h2>
+<figure class="chart" aria-labelledby="fig1-title">
+<h3 id="fig1-title">圖 1 外籍勞工依賴梯隊：海灣六國遠高於東亞</h3>
+<div class="bars" role="img" aria-label="外籍工作者占比橫條圖：卡達95%、阿聯酋90%、科威特85%、巴林78%、阿曼77%、沙烏地阿拉伯76%、汶萊55%、澳門約50%、馬爾地夫43%、新加坡40.2%、馬來西亞13%、香港9.6%、泰國7.65%、台灣7.2%、日本3.7%、南韓3.8%。各國定義不同。">
+<div class="bar-row"><span class="bar-label">卡達</span><span class="bar-track"><span class="bar-fill red" style="display:block;width:95%"></span></span><span class="bar-value">95%</span></div>
+<div class="bar-row"><span class="bar-label">阿聯酋</span><span class="bar-track"><span class="bar-fill red" style="display:block;width:90%"></span></span><span class="bar-value">90%</span></div>
+<div class="bar-row"><span class="bar-label">科威特</span><span class="bar-track"><span class="bar-fill red" style="display:block;width:85%"></span></span><span class="bar-value">85%</span></div>
+<div class="bar-row"><span class="bar-label">巴林</span><span class="bar-track"><span class="bar-fill red" style="display:block;width:78%"></span></span><span class="bar-value">78%</span></div>
+<div class="bar-row"><span class="bar-label">阿曼</span><span class="bar-track"><span class="bar-fill red" style="display:block;width:77%"></span></span><span class="bar-value">77%</span></div>
+<div class="bar-row"><span class="bar-label">沙烏地阿拉伯</span><span class="bar-track"><span class="bar-fill red" style="display:block;width:76%"></span></span><span class="bar-value">76%</span></div>
+<div class="bar-row"><span class="bar-label">汶萊*</span><span class="bar-track"><span class="bar-fill orange" style="display:block;width:55%"></span></span><span class="bar-value">55%</span></div>
+<div class="bar-row"><span class="bar-label">澳門†</span><span class="bar-track"><span class="bar-fill orange" style="display:block;width:50%"></span></span><span class="bar-value">50%</span></div>
+<div class="bar-row"><span class="bar-label">馬爾地夫</span><span class="bar-track"><span class="bar-fill orange" style="display:block;width:43%"></span></span><span class="bar-value">43%</span></div>
+<div class="bar-row"><span class="bar-label">新加坡</span><span class="bar-track"><span class="bar-fill orange" style="display:block;width:40.2%"></span></span><span class="bar-value">40.2%</span></div>
+<div class="bar-row"><span class="bar-label">馬來西亞</span><span class="bar-track"><span class="bar-fill" style="display:block;width:13%"></span></span><span class="bar-value">13%</span></div>
+<div class="bar-row"><span class="bar-label">香港‡</span><span class="bar-track"><span class="bar-fill" style="display:block;width:9.6%"></span></span><span class="bar-value">9.6%</span></div>
+<div class="bar-row"><span class="bar-label">泰國§</span><span class="bar-track"><span class="bar-fill" style="display:block;width:7.65%"></span></span><span class="bar-value">7.65%</span></div>
+<div class="bar-row"><span class="bar-label">台灣</span><span class="bar-track"><span class="bar-fill" style="display:block;width:7.2%"></span></span><span class="bar-value">7.2%</span></div>
+<div class="bar-row"><span class="bar-label">日本</span><span class="bar-track"><span class="bar-fill" style="display:block;width:3.7%"></span></span><span class="bar-value">3.7%</span></div>
+<div class="bar-row"><span class="bar-label">南韓¶</span><span class="bar-track"><span class="bar-fill" style="display:block;width:3.8%"></span></span><span class="bar-value">3.8%</span></div>
+</div>
+<figcaption class="fig-note">圖 1 註：海灣六國為 2025 年 WTW 外籍者占勞動力 <a class="cite" id="cite-1-2" href="#source-1" aria-label="資料來源 1">[1]</a>；新加坡、台灣、日本、南韓窄口徑等見勞動部國際表 <a class="cite" id="cite-2-4" href="#source-2" aria-label="資料來源 2">[2]</a>。*汶萊 55% 為私人部門，不能當全體就業。†澳門為地區而非國家，非居民工作者接近勞動力一半，圖中以約 50% 示意。‡香港 9.6% 僅外籍家庭傭工占勞動力（2024）。§泰國 7.65% 為登記移工（2024 年底）。¶南韓圖中用較廣口徑約 3.8%，窄口徑合法就業資格為 1.8%。馬來西亞圖中用合法約 13%。</figcaption>
+</figure>
+<p>海灣六國的經濟運作基本上建立在外籍勞動力上：2025 年卡達 95%、阿聯酋 90%、科威特 85%、巴林 78%、阿曼 77%、沙烏地阿拉伯 76%。<a class="cite" id="cite-1-3" href="#source-1" aria-label="資料來源 1">[1]</a> 這與台灣、日本、南韓的個位數比例完全不在同一量級。</p>
+<h3>亞洲落差極大，台灣居中偏低</h3>
+<div class="table-wrap"><table>
+<caption>亞洲依賴梯隊與比例口徑</caption>
+<thead><tr><th scope="col">梯隊</th><th scope="col">國家／地區</th><th scope="col">比例與口徑</th></tr></thead>
+<tbody>
+<tr><th scope="row">約四成上下</th><td>馬爾地夫、新加坡、汶萊、澳門</td><td>馬爾地夫約 43%（2022 普查，外籍者占受僱居民）<a class="cite" id="cite-4-1" href="#source-4" aria-label="資料來源 4">[4]</a>；新加坡 40.2%（2025，外籍工作者占總勞動力）<a class="cite" id="cite-2-5" href="#source-2" aria-label="資料來源 2">[2]</a>；汶萊私人部門 55%（2025），公部門以本地人為主，不能直接與新加坡相比；澳門非居民工作者接近總勞動力一半，但澳門是地區、非國家。</td></tr>
+<tr><th scope="row">含難民的舊估計</th><td>黎巴嫩、約旦</td><td>非本國籍就業者曾估計占三至四成，但資料較舊且含大量難民，與一般「引進移工」不是同一回事。</td></tr>
+<tr><th scope="row">約一成上下</th><td>馬來西亞、泰國、香港</td><td>馬來西亞合法外籍工作者約 12–13%，含無證估計約 10–15% <a class="cite" id="cite-5-1" href="#source-5" aria-label="資料來源 5">[5]</a>；泰國登記移工約占勞動力 7.65%（2024 年底），含未登記者估計約 14–15%；香港光是外籍家庭傭工就占勞動力 9.6%（2024；勞動部國際表 2025 年為 9.9%，屬年份差）<a class="cite" id="cite-2-6" href="#source-2" aria-label="資料來源 2">[2]</a><a class="cite" id="cite-6-1" href="#source-6" aria-label="資料來源 6">[6]</a>。</td></tr>
+<tr><th scope="row">東亞對照</th><td>台灣、日本、南韓</td><td>台灣 7.2%（2025，移工／本國籍勞動力）；日本 3.7%（2025）；南韓窄口徑 1.8%（合法就業資格），但 2025 年 5 月外籍居民就業者 110.9 萬人，較廣口徑約占總就業 3.8%。<a class="cite" id="cite-2-7" href="#source-2" aria-label="資料來源 2">[2]</a><a class="cite" id="cite-20-2" href="#source-20" aria-label="資料來源 20">[20]</a></td></tr>
+</tbody></table></div>
+<p>台灣在亞洲不算最依賴外籍勞工：遠低於海灣國家與新加坡，也低於馬來西亞、泰國；但明顯高於日本、南韓。台灣的特點是集中在特定產業——製造業移工約達製造業本國受僱人數 19%，整體 7.2% 會低估製造、營造與照護部門的實際依賴。</p>
+</section>
+<section id="chapter-3" aria-labelledby="chapter-3-title">
+<h2 id="chapter-3-title">3 亞洲制度對照：人口結構與移工來源</h2>
+<p>先看需求面：誰在老化、誰的勞動年齡人口在縮小。圖 2 與下表統一用 UN《世界人口展望 2024》2025 年中位情境推估，七地同年份、同尺度；老年扶養比＝65 歲以上／15–64 歲×100。<a class="cite" id="cite-62-3" href="#source-62" aria-label="資料來源 62">[62]</a><a class="cite" id="cite-63-2" href="#source-63" aria-label="資料來源 63">[63]</a></p>
+<figure class="chart">
+<img src="assets/pyramids-asia.png" alt="亞洲七地人口金字塔：新加坡中位36.2歲、馬來西亞31.0歲、香港47.4歲、泰國40.6歲、台灣44.8歲、日本49.8歲、南韓45.6歲。男性在左、女性在右，紅色虛線為中位年齡；每條橫槓為五歲年齡組占總人口比例。">
+<figcaption class="fig-note">圖 2：亞洲七地人口金字塔（2025 年推估）。橫軸為占該地總人口百分比，左右同尺度；縱軸為年齡（歲）。</figcaption>
+</figure>
+<div class="table-wrap"><table>
+<caption>亞洲七地人口結構指標（2025 年推估）</caption>
+<thead><tr><th scope="col">地區</th><th scope="col" class="num">總人口（百萬）</th><th scope="col" class="num">中位年齡（歲）</th><th scope="col" class="num">0–14 歲（%）</th><th scope="col" class="num">15–64 歲（%）</th><th scope="col" class="num">65 歲以上（%）</th><th scope="col" class="num">老年扶養比 2025</th><th scope="col" class="num">老年扶養比 2050</th></tr></thead>
+<tbody>
+<tr><th scope="row">新加坡</th><td class="num">5.9</td><td class="num">36.2</td><td class="num">11.7</td><td class="num">74.1</td><td class="num">14.2</td><td class="num">19.2</td><td class="num">41.7</td></tr>
+<tr><th scope="row">馬來西亞</th><td class="num">36.0</td><td class="num">31.0</td><td class="num">21.3</td><td class="num">70.7</td><td class="num">8.0</td><td class="num">11.4</td><td class="num">25.1</td></tr>
+<tr><th scope="row">香港</th><td class="num">7.4</td><td class="num">47.4</td><td class="num">10.3</td><td class="num">66.0</td><td class="num">23.7</td><td class="num">35.8</td><td class="num">96.5</td></tr>
+<tr><th scope="row">泰國</th><td class="num">71.6</td><td class="num">40.6</td><td class="num">14.4</td><td class="num">69.6</td><td class="num">16.0</td><td class="num">23.0</td><td class="num">50.2</td></tr>
+<tr><th scope="row">台灣</th><td class="num">23.1</td><td class="num">44.8</td><td class="num">11.5</td><td class="num">68.4</td><td class="num">20.1</td><td class="num">29.3</td><td class="num">73.1</td></tr>
+<tr><th scope="row">日本</th><td class="num">123.1</td><td class="num">49.8</td><td class="num">11.2</td><td class="num">58.8</td><td class="num">30.0</td><td class="num">51.0</td><td class="num">73.1</td></tr>
+<tr><th scope="row">南韓</th><td class="num">51.7</td><td class="num">45.6</td><td class="num">10.2</td><td class="num">69.5</td><td class="num">20.3</td><td class="num">29.3</td><td class="num">75.6</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>老化驅動：日本、香港、台灣、南韓。</strong>中位 44.8–49.8 歲、65 歲以上占 20.1–30.0%；2050 年扶養比推估香港 96.5、南韓 75.6、台灣與日本 73.1，照護需求與勞動年齡人口縮小是共同背景。</li>
+<li><strong>新加坡是被非居民拉年輕的。</strong>總人口中位 36.2 歲、65 歲以上 14.2%，但官方居民中位 43.2 歲、公民 65 歲以上占 20.7%；非居民 190.7 萬人集中在勞動年齡，形成男性 20–39 歲凸起。<a class="cite" id="cite-53-3" href="#source-53" aria-label="資料來源 53">[53]</a> UN 推估總人口 587 萬低於官方 611 萬，實際凸起更明顯。</li>
+<li><strong>馬來西亞人口仍年輕卻大量用移工。</strong>中位 31.0 歲、65 歲以上僅 8.0%、扶養比 11.4 皆七地最低；其依賴主要由薪資、產業與本地勞動供給解釋，不是老化。泰國居中（40.6 歲、16.0%），但 2050 年扶養比推估升至 50.2。</li>
+</ul>
+<p class="fig-note">圖 2 註：金字塔是總人口結構，已含移工、非居民與難民；勞動年齡段會被移工撐寬，不能當成本地人口自然結構，也不能反推移工造成老化或年輕化。香港女性 30–59 歲偏寬含外籍家庭傭工影響；日韓外籍占比小，主要反映本國老化。台灣、香港在 UN 資料中列為「China, Taiwan Province of China」與「China, Hong Kong SAR」，本報告依其涵蓋範圍、改以台灣與香港呈現。2050 年為中位情境推估而非預言。<a class="cite" id="cite-62-4" href="#source-62" aria-label="資料來源 62">[62]</a><a class="cite" id="cite-63-3" href="#source-63" aria-label="資料來源 63">[63]</a></p>
+
+<h3>亞洲七地移工來源：鄰近、制度名單與歷史連結</h3>
+<p>承接前述人口結構，這一節看「人從哪裡來」。七地口徑並不一致——工作許可、合法外籍工作者、外籍家庭傭工、引進移工、外籍工作者與外籍居民就業者都有——所以下表並列呈現、不做精確集中度排名。新加坡官方不公布國籍分布，只能列核准來源名單，不能硬給占比。<a class="cite" id="cite-45-2" href="#source-45" aria-label="資料來源 45">[45]</a></p>
+<div class="table-wrap"><table>
+<caption>亞洲七地移工來源</caption>
+<thead><tr><th scope="col">目的地</th><th scope="col">資料期與口徑</th><th scope="col">主要來源（人數或占比）</th><th scope="col">結構特徵</th></tr></thead>
+<tbody>
+<tr><th scope="row">新加坡</th><td>2025 年底外國勞動力 1,635,700；官方不公布國籍分布 <a class="cite" id="cite-44-1" href="#source-44" aria-label="資料來源 44">[44]</a><a class="cite" id="cite-45-3" href="#source-45" aria-label="資料來源 45">[45]</a></td><td>馬來西亞為傳統來源且可跨產業 <a class="cite" id="cite-45-4" href="#source-45" aria-label="資料來源 45">[45]</a>；Work Permit 核准來源（以海事造船業清單為例）含中國、印度、孟加拉、緬甸、菲律賓、泰國、斯里蘭卡，2025 年 6 月起新增不丹、柬埔寨、寮國，北亞來源含香港、澳門、南韓、台灣 <a class="cite" id="cite-46-1" href="#source-46" aria-label="資料來源 46">[46]</a>。家事移工 316,900 人，主要來自印尼、菲律賓、緬甸，官方不公布三者占比 <a class="cite" id="cite-44-2" href="#source-44" aria-label="資料來源 44">[44]</a><a class="cite" id="cite-47-1" href="#source-47" aria-label="資料來源 47">[47]</a>。</td><td>來源最分散，依產業與證別分流；無官方排名與占比。</td></tr>
+<tr><th scope="row">馬來西亞</th><td>2025-06-30 合法外籍工作者 2,144,789（不含無證者）<a class="cite" id="cite-48-1" href="#source-48" aria-label="資料來源 48">[48]</a></td><td>孟加拉 803,322（37.5%）、印尼 543,514（25.3%）、尼泊爾 332,712（15.5%）、緬甸 173,630（8.1%）、印度 106,929（5.0%）、巴基斯坦 76,011（3.5%）<a class="cite" id="cite-48-2" href="#source-48" aria-label="資料來源 48">[48]</a><a class="cite" id="cite-49-1" href="#source-49" aria-label="資料來源 49">[49]</a></td><td>前三國合計約 78%，以南亞與印尼為主。</td></tr>
+<tr><th scope="row">香港</th><td>2025 年底外籍家庭傭工 378,830（非全部外籍工作者）<a class="cite" id="cite-50-2" href="#source-50" aria-label="資料來源 50">[50]</a></td><td>菲律賓 205,764（54.3%）、印尼 163,718（43.2%）、其他 9,348（2.5%，含泰國、尼泊爾、印度等）<a class="cite" id="cite-50-3" href="#source-50" aria-label="資料來源 50">[50]</a><a class="cite" id="cite-51-1" href="#source-51" aria-label="資料來源 51">[51]</a></td><td>兩國合計 97.5%，是七地中家事移工來源最集中者。</td></tr>
+<tr><th scope="row">泰國</th><td>2026 年 9 月有效工作許可 4,225,503 <a class="cite" id="cite-7-2" href="#source-7" aria-label="資料來源 7">[7]</a></td><td>緬甸約 333 萬（接近八成）、寮國 364,785（8.6%）、柬埔寨 279,854（6.6%）、越南 11,246（&lt;0.3%）、其他約 5–6% <a class="cite" id="cite-7-3" href="#source-7" aria-label="資料來源 7">[7]</a>。柬埔寨原為第二，泰柬邊境衝突後大量返國，2026 年被寮國超過。</td><td>陸地鄰國供應，緬甸一國獨大。</td></tr>
+<tr><th scope="row">台灣</th><td>2025 年底引進移工在臺 866,275（含聘僱許可失效 100,063；有效許可 766,212）<a class="cite" id="cite-9-3" href="#source-9" aria-label="資料來源 9">[9]</a><a class="cite" id="cite-10-2" href="#source-10" aria-label="資料來源 10">[10]</a></td><td>印尼 37.6%、越南 34.1%、菲律賓 20.1%、泰國 8.2% <a class="cite" id="cite-9-4" href="#source-9" aria-label="資料來源 9">[9]</a></td><td>四國幾乎 100%，制度名單鎖定。</td></tr>
+<tr><th scope="row">日本</th><td>2025 年 10 月外籍工作者 2,571,037 <a class="cite" id="cite-23-2" href="#source-23" aria-label="資料來源 23">[23]</a></td><td>越南 23.6%、中國（含港澳）16.8%、菲律賓 10.1%、尼泊爾 9.2%、印尼 8.9%、緬甸約 6.4%、巴西約 5.2% <a class="cite" id="cite-23-3" href="#source-23" aria-label="資料來源 23">[23]</a></td><td>亞洲為主但較分散；緬甸、印尼、尼泊爾成長快。</td></tr>
+<tr><th scope="row">南韓</th><td>2025 年 5 月外籍居民就業者約 1,109,000 <a class="cite" id="cite-20-3" href="#source-20" aria-label="資料來源 20">[20]</a></td><td>中國籍朝鮮族約 341,000、越南約 149,000、中國（非朝鮮族）約 54,000 <a class="cite" id="cite-20-4" href="#source-20" aria-label="資料來源 20">[20]</a>；登記外國人中中國 29.8%、越南 18.4%、尼泊爾 5.5%、烏茲別克 4.3%、柬埔寨 4.1%。E-9 非專業移工以柬埔寨、尼泊爾、越南為多。</td><td>族裔連結（朝鮮族）與制度引進並存。</td></tr>
+</tbody></table></div>
+<h3>怎麼讀這張表</h3>
+<ul>
+<li><strong>鄰近型：</strong>泰國靠緬甸、寮國、柬埔寨；新加坡與馬來西亞彼此也是重要勞動力來源與目的地。</li>
+<li><strong>制度名單型：</strong>台灣四國、香港家事工兩國最集中；新加坡名單較寬且依產業分流。</li>
+<li><strong>歷史／族裔型：</strong>南韓朝鮮族、日本巴西裔等顯示來源不只由工資決定。</li>
+</ul>
+<div class="callout warn"><strong>提醒：</strong>香港只列外籍家庭傭工、新加坡無官方國籍占比、南韓含外籍居民就業者，三者不能與其他四地做精確集中度排名。</div>
+</section>
+<section id="chapter-4" aria-labelledby="chapter-4-title">
+<h2 id="chapter-4-title">4 與台灣經濟水準相近國家：先看人口結構</h2>
+<p>同級六國先用同一把尺看老化，再進入比例與薪資。圖 3 與下表同為 UN《世界人口展望 2024》2025 年中位情境推估，與圖 2 相同尺度；台日韓重複出現是為組內直接比較。<a class="cite" id="cite-62-5" href="#source-62" aria-label="資料來源 62">[62]</a><a class="cite" id="cite-63-4" href="#source-63" aria-label="資料來源 63">[63]</a></p>
+<figure class="chart">
+<img src="assets/pyramids-peer.png" alt="所得同級六國人口金字塔：台灣中位44.8歲、西班牙45.9歲、義大利48.2歲、捷克43.8歲、南韓45.6歲、日本49.8歲。男性在左、女性在右，紅色虛線為中位年齡；每條橫槓為五歲年齡組占總人口比例。">
+<figcaption class="fig-note">圖 3：所得同級六國人口金字塔（2025 年推估）。橫軸為占該地總人口百分比，左右同尺度；縱軸為年齡（歲）。</figcaption>
+</figure>
+<div class="table-wrap"><table>
+<caption>所得同級六國人口結構指標（2025 年推估）</caption>
+<thead><tr><th scope="col">地區</th><th scope="col" class="num">總人口（百萬）</th><th scope="col" class="num">中位年齡（歲）</th><th scope="col" class="num">0–14 歲（%）</th><th scope="col" class="num">15–64 歲（%）</th><th scope="col" class="num">65 歲以上（%）</th><th scope="col" class="num">老年扶養比 2025</th><th scope="col" class="num">老年扶養比 2050</th></tr></thead>
+<tbody>
+<tr><th scope="row">台灣</th><td class="num">23.1</td><td class="num">44.8</td><td class="num">11.5</td><td class="num">68.4</td><td class="num">20.1</td><td class="num">29.3</td><td class="num">73.1</td></tr>
+<tr><th scope="row">西班牙</th><td class="num">47.9</td><td class="num">45.9</td><td class="num">12.6</td><td class="num">65.7</td><td class="num">21.6</td><td class="num">32.9</td><td class="num">68.8</td></tr>
+<tr><th scope="row">義大利</th><td class="num">59.1</td><td class="num">48.2</td><td class="num">11.7</td><td class="num">63.2</td><td class="num">25.1</td><td class="num">39.7</td><td class="num">70.4</td></tr>
+<tr><th scope="row">捷克</th><td class="num">10.6</td><td class="num">43.8</td><td class="num">15.1</td><td class="num">63.7</td><td class="num">21.2</td><td class="num">33.2</td><td class="num">52.4</td></tr>
+<tr><th scope="row">南韓</th><td class="num">51.7</td><td class="num">45.6</td><td class="num">10.2</td><td class="num">69.5</td><td class="num">20.3</td><td class="num">29.3</td><td class="num">75.6</td></tr>
+<tr><th scope="row">日本</th><td class="num">123.1</td><td class="num">49.8</td><td class="num">11.2</td><td class="num">58.8</td><td class="num">30.0</td><td class="num">51.0</td><td class="num">73.1</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>六國全是老化社會，差別在程度。</strong>義大利最老（中位 48.2 歲、65 歲以上 25.1%、扶養比 39.7），西班牙次之（45.9 歲、21.6%）；台灣中位 44.8 歲、65 歲以上 20.1%，與南韓（45.6 歲、20.3%）接近，日本則已是 30.0% 的超高齡結構。</li>
+<li><strong>2050 年壓力排序會翻轉。</strong>扶養比推估南韓 75.6、台灣與日本 73.1、義大利 70.4、西班牙 68.8、捷克 52.4。台灣與南韓目前外籍比例偏低，但未來壓力上升最快；只看現在比例會低估需求變化。</li>
+<li><strong>捷克形狀不同，要結合戰爭移民讀。</strong>捷克 0–14 歲占 15.1% 六國最高、底盤較寬，勞動年齡段受烏克蘭難民與鄰國移動影響；西義勞動年齡段含長期移民與其子女。歐洲三國金字塔被移民改寫的程度高於東亞三國。</li>
+</ul>
+<p class="fig-note">圖 3 註：口徑同圖 2——總人口含移工、長期移民與難民，不能當成本國出生人口的自然結構；西班牙、義大利、捷克尤其如此。2050 年老年扶養比為 UN 中位情境推估，不是預言。接下來的比例與薪資比較，須放在這個老化背景下讀：比例低不必然代表需求低，也可能代表制度開放較慢。<a class="cite" id="cite-62-6" href="#source-62" aria-label="資料來源 62">[62]</a><a class="cite" id="cite-63-5" href="#source-63" aria-label="資料來源 63">[63]</a></p>
+
+<h3>同級六國比例與薪資差距</h3>
+<p>選取標準為 2025 年名目人均 GDP：台灣 39,512 美元、西班牙 38,595 美元、南韓 36,408 美元、捷克 36,288 美元、日本 36,119 美元，義大利 43,270 美元稍高。<a class="cite" id="cite-8-2" href="#source-8" aria-label="資料來源 8">[8]</a> 這是名目而非購買力平價（PPP）；若用 PPP，台灣高出許多，同級組會完全不同。歐洲三國的外籍工作者含歐盟自由移動者、長期居民與難民，不完全等於台灣限業、限期的移工制度；薪資差距多為未調整產業、職位、年資的原始差距。</p>
+<div class="callout">
+<h3 style="margin-top:0">為什麼新加坡、馬來西亞不在同級六國？</h3>
+<p>本報告有兩組對照：所得同級組（台灣、西班牙、義大利、捷克、南韓、日本）以 2025 年名目人均 GDP 選取；亞洲制度對照組（新加坡、馬來西亞、香港、泰國，連同台灣、日本、南韓）看的是區域移工制度、來源與執法口徑，不代表所得相近。<a class="cite" id="cite-8-3" href="#source-8" aria-label="資料來源 8">[8]</a></p>
+<div class="table-wrap"><table>
+<caption>台灣與亞洲制度對照地區的所得比較</caption>
+<thead><tr><th scope="col">地區</th><th scope="col" class="num">2025 年名目人均 GDP（美元）</th><th scope="col" class="num">PPP 人均 GDP（國際美元）</th></tr></thead>
+<tbody>
+<tr><th scope="row">台灣</th><td class="num">39,512</td><td class="num">約 90,256</td></tr>
+<tr><th scope="row">新加坡</th><td class="num">99,365（約台灣 2.5 倍）</td><td class="num">約 164,244（約 1.8 倍）</td></tr>
+<tr><th scope="row">馬來西亞</th><td class="num">13,965（約台灣 35%）</td><td class="num">約 44,131（約一半）</td></tr>
+<tr><th scope="row">香港</th><td class="num">56,876</td><td class="num">約 80,408</td></tr>
+<tr><th scope="row">泰國</th><td class="num">8,057</td><td class="num">約 26,248</td></tr>
+</tbody></table></div>
+<p>因此新加坡是高所得、高依賴對照，馬來西亞是較低所得但大量使用區域移工的對照；兩者不是漏選，而是分屬制度對照組。香港所得較接近台灣，但因家事工口徑與城市型制度，仍放在亞洲制度對照組。</p>
+</div>
+<div class="table-wrap"><table>
+<caption>同級六國外籍工作者比例與薪資差距</caption>
+<thead><tr><th scope="col">國家</th><th scope="col" class="num">人均 GDP 2025 名目</th><th scope="col">外籍工作者比例與口徑</th><th scope="col">薪資差距（原始）</th></tr></thead>
+<tbody>
+<tr><th scope="row">台灣</th><td class="num">39,512</td><td>7.2%（2025，移工／本國籍勞動力）<a class="cite" id="cite-2-8" href="#source-2" aria-label="資料來源 2">[2]</a></td><td>製造業總薪資約本勞 61.6%、營建 71.1%；經常性薪資約 62–63%，工時較長 <a class="cite" id="cite-11-2" href="#source-11" aria-label="資料來源 11">[11]</a>。家庭看護含加班平均 NT$24,200（2025 年 6 月），不適用最低工資 <a class="cite" id="cite-12-2" href="#source-12" aria-label="資料來源 12">[12]</a>。</td></tr>
+<tr><th scope="row">西班牙</th><td class="num">38,595</td><td>14.1%（2025，社保登記者占比）<a class="cite" id="cite-13-2" href="#source-13" aria-label="資料來源 13">[13]</a><a class="cite" id="cite-14-1" href="#source-14" aria-label="資料來源 14">[14]</a></td><td>第一代移民比本國出生者低約 29.9% <a class="cite" id="cite-15-2" href="#source-15" aria-label="資料來源 15">[15]</a>；全球南方移民 2023 年低約 35%。</td></tr>
+<tr><th scope="row">義大利</th><td class="num">43,270</td><td>外國籍占就業 10.5%（2024）；外國出生約 15% <a class="cite" id="cite-16-2" href="#source-16" aria-label="資料來源 16">[16]</a></td><td>2023 年平均時薪低 32.6%，中位數低 26.5% <a class="cite" id="cite-17-2" href="#source-17" aria-label="資料來源 17">[17]</a>。</td></tr>
+<tr><th scope="row">捷克</th><td class="num">36,288</td><td>約 18–22%（2025，就業關係／估計，烏克蘭難民推升）<a class="cite" id="cite-18-1" href="#source-18" aria-label="資料來源 18">[18]</a><a class="cite" id="cite-19-2" href="#source-19" aria-label="資料來源 19">[19]</a></td><td>烏克蘭人中位薪資低約 21–23%；斯洛伐克人高於捷克人，其他外籍者整體接近捷克人 <a class="cite" id="cite-18-2" href="#source-18" aria-label="資料來源 18">[18]</a>。</td></tr>
+<tr><th scope="row">南韓</th><td class="num">36,408</td><td>較廣口徑約 3.8%（2025 年 5 月外籍居民就業者 110.9 萬）<a class="cite" id="cite-20-5" href="#source-20" aria-label="資料來源 20">[20]</a></td><td>舊 OECD 資料本國出生薪資為外國出生 1.55 倍（外籍低約 35%）<a class="cite" id="cite-22-1" href="#source-22" aria-label="資料來源 22">[22]</a>；韓國銀行研究控制特徵後，初到者仍低 17–29% <a class="cite" id="cite-21-1" href="#source-21" aria-label="資料來源 21">[21]</a>。</td></tr>
+<tr><th scope="row">日本</th><td class="num">36,119</td><td>3.7%（2025）<a class="cite" id="cite-2-9" href="#source-2" aria-label="資料來源 2">[2]</a><a class="cite" id="cite-23-4" href="#source-23" aria-label="資料來源 23">[23]</a></td><td>原始差距 28%；控制個人特徵降至 16%；再控制職業、工作場所、年資、雇用型態後近乎消失 <a class="cite" id="cite-24-2" href="#source-24" aria-label="資料來源 24">[24]</a>。</td></tr>
+</tbody></table></div>
+
+<h3>比例偏低、差距偏大：台灣的位置</h3>
+<figure class="chart" aria-labelledby="fig-peer-title">
+<h3 id="fig-peer-title">圖 4 同級六國：比例高低與薪資差距不是同一件事</h3>
+<div class="two-charts">
+<div><h3>外籍工作者比例（%）<br><span class="small">捷克為約 18–22% 上限</span></h3><div class="bars" role="img" aria-label="外籍工作者比例：捷克22%、西班牙14.1%、義大利10.5%、台灣7.2%、南韓3.8%、日本3.7%">
+<div class="bar-row"><span class="bar-label">捷克</span><span class="bar-track"><span class="bar-fill" style="display:block;width:88%"></span></span><span class="bar-value">22%</span></div>
+<div class="bar-row"><span class="bar-label">西班牙</span><span class="bar-track"><span class="bar-fill" style="display:block;width:56.4%"></span></span><span class="bar-value">14.1%</span></div>
+<div class="bar-row"><span class="bar-label">義大利</span><span class="bar-track"><span class="bar-fill" style="display:block;width:42%"></span></span><span class="bar-value">10.5%</span></div>
+<div class="bar-row"><span class="bar-label">台灣</span><span class="bar-track"><span class="bar-fill" style="display:block;width:28.8%"></span></span><span class="bar-value">7.2%</span></div>
+<div class="bar-row"><span class="bar-label">南韓</span><span class="bar-track"><span class="bar-fill" style="display:block;width:15.2%"></span></span><span class="bar-value">3.8%</span></div>
+<div class="bar-row"><span class="bar-label">日本</span><span class="bar-track"><span class="bar-fill" style="display:block;width:14.8%"></span></span><span class="bar-value">3.7%</span></div>
+</div></div>
+<div><h3>原始薪資差距（外籍低於本勞 %）<br><span class="small">台灣為製造業總薪資口徑</span></h3><div class="bars" role="img" aria-label="原始薪資差距：捷克22%、西班牙29.9%、義大利32.6%、台灣38.4%、南韓35%、日本28%">
+<div class="bar-row"><span class="bar-label">捷克</span><span class="bar-track"><span class="bar-fill orange" style="display:block;width:48.9%"></span></span><span class="bar-value">22%</span></div>
+<div class="bar-row"><span class="bar-label">西班牙</span><span class="bar-track"><span class="bar-fill orange" style="display:block;width:66.4%"></span></span><span class="bar-value">29.9%</span></div>
+<div class="bar-row"><span class="bar-label">義大利</span><span class="bar-track"><span class="bar-fill orange" style="display:block;width:72.4%"></span></span><span class="bar-value">32.6%</span></div>
+<div class="bar-row"><span class="bar-label">台灣</span><span class="bar-track"><span class="bar-fill orange" style="display:block;width:85.3%"></span></span><span class="bar-value">38.4%</span></div>
+<div class="bar-row"><span class="bar-label">南韓</span><span class="bar-track"><span class="bar-fill orange" style="display:block;width:77.8%"></span></span><span class="bar-value">35%</span></div>
+<div class="bar-row"><span class="bar-label">日本</span><span class="bar-track"><span class="bar-fill orange" style="display:block;width:62.2%"></span></span><span class="bar-value">28%</span></div>
+</div></div>
+</div>
+<figcaption class="fig-note">圖 4 註：左圖捷克以約 18–22% 上限 22% 繪製；右圖台灣 38.4% 為製造業產業移工總薪資約本勞 61.6% 的換算 <a class="cite" id="cite-11-3" href="#source-11" aria-label="資料來源 11">[11]</a>，捷克 22% 為烏克蘭人中位薪資差距約 21–23% 的中點，南韓 35% 為舊 OECD 口徑 <a class="cite" id="cite-22-2" href="#source-22" aria-label="資料來源 22">[22]</a>。各國薪資口徑與年份不同，僅供量級比較。</figcaption>
+</figure>
+<h3>三個結論</h3>
+<ul>
+<li><strong>台灣移工比例在同級國家中偏低</strong>，只高於日本、南韓，低於西班牙、義大利、捷克。</li>
+<li><strong>薪資差距大家都大</strong>，原始差距普遍約 25–35%；台灣產業移工低約三到四成，屬偏大一端。</li>
+<li><strong>台灣特殊之處在家庭看護工不適用最低工資、移工工時較長</strong>，用時薪看差距比月薪更大。日本研究則顯示，差距主要來自被分配到低薪工作與雇用型態，而非同工不同酬本身 <a class="cite" id="cite-24-3" href="#source-24" aria-label="資料來源 24">[24]</a>；這提醒我們：原始差距不能直接讀成「同工作少付多少」。</li>
+</ul>
+<h3>主要工作類型：東亞製造、南歐服務與照護</h3>
+<p>先分清兩種數字：台灣、南韓、日本、捷克多為「移工分布在哪些產業」；西班牙、義大利有些數字是「該產業裡外籍者占多少」。兩者不能直接混比。</p>
+<div class="table-wrap"><table>
+<caption>同級六國主要工作類型</caption>
+<thead><tr><th scope="col">國家</th><th scope="col">主要工作類型</th></tr></thead>
+<tbody>
+<tr><th scope="row">台灣<br><span class="small">2025 年底分布</span></th><td>製造業 55.7%、家庭看護／幫傭 24.2%，合計約八成；營建工程 4.0%、農林漁牧 2.7%、機構看護 1.9%。<a class="cite" id="cite-9-5" href="#source-9" aria-label="資料來源 9">[9]</a><a class="cite" id="cite-10-3" href="#source-10" aria-label="資料來源 10">[10]</a></td></tr>
+<tr><th scope="row">西班牙<br><span class="small">產業內外籍占比</span></th><td>旅宿餐飲 28.8%、農業約 25.3–26%、營建 23.2%、運輸 17.8%、行政服務 17.6%（2025 社保登記）<a class="cite" id="cite-13-3" href="#source-13" aria-label="資料來源 13">[13]</a><a class="cite" id="cite-14-2" href="#source-14" aria-label="資料來源 14">[14]</a>；外國出生者占家事服務約 72%。外籍自營業者約 49.7 萬人，與台灣很不同 <a class="cite" id="cite-14-3" href="#source-14" aria-label="資料來源 14">[14]</a>。</td></tr>
+<tr><th scope="row">義大利<br><span class="small">產業內外籍占比</span></th><td>個人服務與家庭照護至少 30%、農業約 18%、旅宿餐飲約 17%、營建約 16% <a class="cite" id="cite-16-3" href="#source-16" aria-label="資料來源 16">[16]</a>；居家照護員（badanti）77% 為外國籍、家庭幫傭 69%。製造、物流、清潔、餐飲也是大量聘用領域。</td></tr>
+<tr><th scope="row">捷克<br><span class="small">2025 年底就業關係</span></th><td>製造約 21.84 萬筆、行政與支援服務 18.93 萬（多為派遣、清潔、保全）、批發零售與汽修 9.19 萬、營建 8.16 萬、運輸倉儲 6.87 萬、旅宿餐飲 6.72 萬 <a class="cite" id="cite-19-3" href="#source-19" aria-label="資料來源 19">[19]</a>。多為設備操作員、組裝員與基層勞力工作。注意就業關係可一人多筆。</td></tr>
+<tr><th scope="row">南韓<br><span class="small">2025 外籍就業者</span></th><td>礦業與製造業 44.9%、批發零售與住宿餐飲 20.4%、事業／個人／公共服務 13.4%、營建約 9.6%、農林漁業約 9% <a class="cite" id="cite-20-6" href="#source-20" aria-label="資料來源 20">[20]</a>。只看非專業移工（E-9），製造業高達 79.7%。</td></tr>
+<tr><th scope="row">日本<br><span class="small">2025 年 10 月分布</span></th><td>製造業 24.7%、其他服務業（含派遣）15.2%、批發零售 13.3%、住宿餐飲 12.4%、營建 8.0% <a class="cite" id="cite-23-5" href="#source-23" aria-label="資料來源 23">[23]</a>；醫療照護成長最快。零售與餐飲占比高，部分來自留學生打工。</td></tr>
+</tbody></table></div>
+<p>整體 pattern：東亞三國以製造業為核心，台灣再加家庭照護、南韓加農漁業、日本分散到零售餐飲；南歐兩國以旅宿、農業、營建與家庭照護為主；捷克介於兩者之間，製造、物流與派遣服務都很重。台灣集中度最高，幾乎沒有進入零售、餐飲、旅宿等一般服務業，這是制度限業造成的，不完全是市場自然分布。</p>
+
+<h3 id="care-models">照護模式：為什麼台灣住家移工特別多？台日韓對照</h3>
+<p>先修正前提：日本、南韓的照護需求不比台灣低，低的是「住在家裡的外籍看護」這種人力形式。台灣用低薪住家移工填補公共長照的時數與夜間缺口；日韓用長照保險購買本國照服員的分段服務與機構照護。</p>
+<div class="table-wrap"><table>
+<caption>台日韓照護模式對照</caption>
+<thead><tr><th scope="col">國家</th><th scope="col">長照制度起點與財源</th><th scope="col">主要服務組織</th><th scope="col">外籍照護人員位置</th><th scope="col">人力規模與缺口</th></tr></thead>
+<tbody>
+<tr><th scope="row">台灣</th><td>1992 年開放外籍家庭看護 <a class="cite" id="cite-73-1" href="#source-73" aria-label="資料來源 73">[73]</a>；長照 2.0 於 2017 年擴大，採稅收制（特定稅收與預算），給付額度與時數有限 <a class="cite" id="cite-72-1" href="#source-72" aria-label="資料來源 72">[72]</a></td><td>一戶一名住家移工提供近全天候一對一陪伴；公共居服分段到府，夜間與臨時需求難覆蓋</td><td>2025 年底家庭看護／幫傭占移工 24.2%（約 21.0 萬人）、機構看護 1.9% <a class="cite" id="cite-9-6" href="#source-9" aria-label="資料來源 9">[9]</a><a class="cite" id="cite-10-4" href="#source-10" aria-label="資料來源 10">[10]</a>；家庭看護未納勞基法與最低工資 <a class="cite" id="cite-12-3" href="#source-12" aria-label="資料來源 12">[12]</a></td><td>本國照服員 2025 年約 10.3 萬人 <a class="cite" id="cite-71-2" href="#source-71" aria-label="資料來源 71">[71]</a>；住宿機構夜班與重度照護人力仍不足</td></tr>
+<tr><th scope="row">日本</th><td>長照保險 2000 年上路，保費與稅收約各半；2023 年長照支出占 GDP 2.4%，65 歲以上使用者占 15.3% <a class="cite" id="cite-64-2" href="#source-64" aria-label="資料來源 64">[64]</a></td><td>居家訪視、日照、短期住宿與機構由服務單位排班，一名工作者輪流服務多人</td><td>主要受僱於機構／服務單位，有語言與技能門檻、薪資比照日本人；2025 年 4 月起特定技能與技能實習才較廣泛開放居家訪視（須訓練與經驗）<a class="cite" id="cite-65-2" href="#source-65" aria-label="資料來源 65">[65]</a><a class="cite" id="cite-66-1" href="#source-66" aria-label="資料來源 66">[66]</a></td><td>約 720 萬人認定需照護／支援（2024 年度）；照護工作者約 212.6 萬人（2024 年 10 月），2040 年推估需求缺口約 57 萬人 <a class="cite" id="cite-65-3" href="#source-65" aria-label="資料來源 65">[65]</a><a class="cite" id="cite-66-2" href="#source-66" aria-label="資料來源 66">[66]</a></td></tr>
+<tr><th scope="row">南韓</th><td>長照保險 2008 年上路；2023 年支出占 GDP 1.1%，65 歲以上使用者占 11.7% <a class="cite" id="cite-64-3" href="#source-64" aria-label="資料來源 64">[64]</a></td><td>居家訪視與機構服務由單位提供；2024 年受益者約 116.5 萬人 <a class="cite" id="cite-67-1" href="#source-67" aria-label="資料來源 67">[67]</a></td><td>正式長照外籍人員很少（2024 年照護部門外籍者 6,644 人 <a class="cite" id="cite-68-2" href="#source-68" aria-label="資料來源 68">[68]</a>）；菲律賓家事照護試辦須適用最低工資，家庭支付約每小時 16,800 韓元，無法複製低價住家模式 <a class="cite" id="cite-69-1" href="#source-69" aria-label="資料來源 69">[69]</a></td><td>照護部門工作者約 65.7 萬人（2024 年，六成以上逾 60 歲），2028 年推估缺口約 11 萬人 <a class="cite" id="cite-68-3" href="#source-68" aria-label="資料來源 68">[68]</a></td></tr>
+</tbody></table></div>
+<div class="callout"><strong>量級換算（本報告粗算）：</strong>每 100 名 65 歲以上人口，台灣本國照服員約 2.2 人＋家庭外籍看護／幫傭約 4.5 人＝約 6.7 人；日本照護工作者約 5.8 人；南韓約 6.3 人。分母為 UN 2025 年推估 65 歲以上人口（台灣約 464 萬、日本約 3,693 萬、南韓約 1,050 萬 <a class="cite" id="cite-62-7" href="#source-62" aria-label="資料來源 62">[62]</a><a class="cite" id="cite-63-6" href="#source-63" aria-label="資料來源 63">[63]</a>），分子為上表 2024–2025 年人數。人數定義、兼職／全職與工時不同，住家移工工時遠長於分段服務，不能當精確生產力比較；用途只是顯示總人力密度量級相近、組成不同。</div>
+<h3>四個原因</h3>
+<p class="small">同住與家庭照顧偏好只能作輔助解釋，不是決定性民族性。</p>
+<ol>
+<li><strong>日韓較早建立長照保險。</strong>2000／2008 年起以保險支付居家、日照、短住與機構服務，需求由機構排班承接 <a class="cite" id="cite-64-4" href="#source-64" aria-label="資料來源 64">[64]</a>。</li>
+<li><strong>台灣先開放便宜住家移工，形成路徑依賴。</strong>1992 年開放、公共長照晚二十多年擴大；約三萬元取得近全天候陪伴，也壓低本國照服員薪資與機構服務發展空間 <a class="cite" id="cite-71-3" href="#source-71" aria-label="資料來源 71">[71]</a><a class="cite" id="cite-72-2" href="#source-72" aria-label="資料來源 72">[72]</a><a class="cite" id="cite-73-2" href="#source-73" aria-label="資料來源 73">[73]</a>。</li>
+<li><strong>日韓沒有大規模低薪住家移工制度。</strong>日本有語言技能門檻與同工薪資，南韓試辦須付最低工資，價格無法壓到台灣、香港、新加坡的住家模式 <a class="cite" id="cite-65-4" href="#source-65" aria-label="資料來源 65">[65]</a><a class="cite" id="cite-69-2" href="#source-69" aria-label="資料來源 69">[69]</a>。</li>
+<li><strong>組織方式不同。</strong>台灣是一對一住家陪伴（含夜間看顧、煮飯、打掃）；日韓把需求拆給訪視、日照、短住、機構與醫院型長照輪班分擔。</li>
+</ol>
+<div class="callout warn"><strong>提醒：</strong>日韓缺口表現為機構招不到人、服務時數不足、家屬離職照顧與照護人力老化，不代表需求已被滿足。南韓另有醫院／療養醫院私人看護，含中國籍朝鮮族等外籍人員，正式長照統計可能低估外籍照護的實際角色 <a class="cite" id="cite-68-4" href="#source-68" aria-label="資料來源 68">[68]</a><a class="cite" id="cite-70-1" href="#source-70" aria-label="資料來源 70">[70]</a>；上表 6,644 人不是全部外籍照護人員。</div>
+
+<h3>移工來源國：鄰近、語言歷史與制度名單</h3>
+<p>歐洲數字含長期居民、歐盟自由移動者與難民，不完全是「引進移工」來源；東亞三國較接近制度性引進結果。</p>
+<div class="table-wrap"><table>
+<caption>同級六國移工來源</caption>
+<thead><tr><th scope="col">國家</th><th scope="col">主要來源</th></tr></thead>
+<tbody>
+<tr><th scope="row">台灣<br><span class="small">2025 年底</span></th><td>總計 866,275 人，含聘僱許可失效 100,063 人；有效聘僱許可 766,212 人 <a class="cite" id="cite-9-7" href="#source-9" aria-label="資料來源 9">[9]</a><a class="cite" id="cite-10-5" href="#source-10" aria-label="資料來源 10">[10]</a>。印尼 325,529（37.6%）、越南 295,719（34.1%）、菲律賓 173,784（20.1%）、泰國 71,241（8.2%），四國合計幾乎 100%。印尼以家庭看護為主、越南以製造為主、菲律賓集中電子科技業、泰國多在營建與傳統製造。</td></tr>
+<tr><th scope="row">西班牙<br><span class="small">2025 年底社保</span></th><td>外籍登記者約 310 萬人：摩洛哥 373,436、羅馬尼亞 336,530、哥倫比亞 250,248、委內瑞拉 215,735、義大利 204,700、中國 128,113、秘魯 101,144、烏克蘭 78,456 <a class="cite" id="cite-14-4" href="#source-14" aria-label="資料來源 14">[14]</a>。國籍口徑，入籍者不計原出生國；拉美移民成長最快。</td></tr>
+<tr><th scope="row">義大利<br><span class="small">外國籍居民組成</span></th><td>羅馬尼亞 21.9%、阿爾巴尼亞 9.0%、摩洛哥 8.9%、中國 5.0%、烏克蘭 4.8%、印度 4.8%、孟加拉 3.5%、菲律賓 3.0%、摩爾多瓦 2.8%、秘魯 2.5%，前十約 66% <a class="cite" id="cite-16-4" href="#source-16" aria-label="資料來源 16">[16]</a>。此為居民而非就業者組成。照護常見羅馬尼亞、烏克蘭、菲律賓人；營建以阿爾巴尼亞、羅馬尼亞人為多。</td></tr>
+<tr><th scope="row">捷克<br><span class="small">2025 年底</span></th><td>外籍就業關係 935,322 筆：烏克蘭 357,814（38.3%）、斯洛伐克約 229,000（24.5%）、羅馬尼亞約 45,400、波蘭約 44,400、保加利亞約 34,800 <a class="cite" id="cite-19-4" href="#source-19" aria-label="資料來源 19">[19]</a>。越南人占外國居民約 6%，是長期社群且多自營，不完全反映在受僱數字。</td></tr>
+<tr><th scope="row">南韓<br><span class="small">2025 就業者</span></th><td>中國籍朝鮮族約 34.1 萬、越南約 14.9 萬、中國（非朝鮮族）約 5.4 萬 <a class="cite" id="cite-20-7" href="#source-20" aria-label="資料來源 20">[20]</a>。登記外國人中中國 29.8%、越南 18.4%、尼泊爾 5.5%、烏茲別克 4.3%、柬埔寨 4.1%。E-9 非專業移工以柬埔寨、尼泊爾各約 4.7 萬、越南約 3.9 萬為多。</td></tr>
+<tr><th scope="row">日本<br><span class="small">2025 年 10 月</span></th><td>越南 23.6%、中國（含港澳）16.8%、菲律賓 10.1%、尼泊爾 9.2%、印尼 8.9%、緬甸約 6.4%、巴西約 5.2% <a class="cite" id="cite-23-6" href="#source-23" aria-label="資料來源 23">[23]</a>。緬甸、印尼、尼泊爾成長最快，來源比台灣分散。</td></tr>
+</tbody></table></div>
+<p>來源結構大致由三種力量決定：地理鄰近（捷克的烏克蘭與斯洛伐克、西班牙的摩洛哥、泰國的緬甸）、語言與歷史連結（西班牙的拉美、義大利的羅馬尼亞與阿爾巴尼亞）、制度開放名單（台灣只有四國，日本與南韓開放十幾個國家）。台灣來源被政策鎖死在四個東南亞國家，單一來源風險最高，也因此近年討論新增印度等來源國。</p>
+</section>
+<section id="chapter-5" aria-labelledby="chapter-5-title">
+<h2 id="chapter-5-title">5 勞動條件：制度保障與身分自由</h2>
+<p>勞動條件不能只看薪資。本章用五個面向比較：最低工資與工時保障、能不能換雇主、家事工是否受保護、招募費用與債務、能否長期居留與帶家人。整體而言，歐洲三國制度保障最好；東亞三國是「合法工作期間受保護，但身分綁雇主、難以定居」。</p>
+<div class="table-wrap"><table class="matrix">
+<caption>圖 5 勞動條件制度比較矩陣</caption>
+<thead><tr><th scope="col">國家</th><th scope="col">工資工時</th><th scope="col">換雇主</th><th scope="col">家事工</th><th scope="col">招募費</th><th scope="col">定居家庭</th></tr></thead>
+<tbody>
+<tr><th scope="row">西班牙</th><td>●<span class="sr-only">較完整</span></td><td>●<span class="sr-only">較完整</span></td><td>●<span class="sr-only">較完整</span></td><td>◐<span class="sr-only">部分或有條件</span></td><td>●<span class="sr-only">較完整</span></td></tr>
+<tr><th scope="row">捷克</th><td>●<span class="sr-only">較完整</span></td><td>◐<span class="sr-only">部分或有條件</span></td><td>◐<span class="sr-only">部分或有條件</span></td><td>◐<span class="sr-only">部分或有條件</span></td><td>◐<span class="sr-only">部分或有條件</span></td></tr>
+<tr><th scope="row">義大利</th><td>◐<span class="sr-only">部分或有條件</span></td><td>●<span class="sr-only">較完整</span></td><td>◐<span class="sr-only">部分或有條件</span></td><td>◐<span class="sr-only">部分或有條件</span></td><td>●<span class="sr-only">較完整</span></td></tr>
+<tr><th scope="row">日本特定技能</th><td>●<span class="sr-only">較完整</span></td><td>◐<span class="sr-only">部分或有條件</span></td><td>◐<span class="sr-only">部分或有條件</span></td><td>●<span class="sr-only">較完整</span></td><td>◐<span class="sr-only">部分或有條件</span></td></tr>
+<tr><th scope="row">南韓 E-9</th><td>◐<span class="sr-only">部分或有條件</span></td><td>○<span class="sr-only">明顯受限</span></td><td>○<span class="sr-only">明顯受限</span></td><td>●<span class="sr-only">較完整</span></td><td>○<span class="sr-only">明顯受限</span></td></tr>
+<tr><th scope="row">台灣產業移工</th><td>◐<span class="sr-only">部分或有條件</span></td><td>○<span class="sr-only">明顯受限</span></td><td>—<span class="sr-only">不適用</span></td><td>○<span class="sr-only">明顯受限</span></td><td>○<span class="sr-only">明顯受限</span></td></tr>
+<tr><th scope="row">台灣家事移工</th><td>○<span class="sr-only">明顯受限</span></td><td>○<span class="sr-only">明顯受限</span></td><td>○<span class="sr-only">明顯受限</span></td><td>○<span class="sr-only">明顯受限</span></td><td>○<span class="sr-only">明顯受限</span></td></tr>
+</tbody></table></div>
+<p class="fig-note">圖 5 勞動條件制度比較矩陣：● 較完整、◐ 部分或有條件、○ 明顯受限。此為依本章制度內容的定性歸納，非官方評分；實際體驗受非正式就業、派遣與執法落差影響。</p>
+<div class="callout"><strong>制度設計排序：</strong>西班牙 ＞ 捷克 ≈ 義大利 ＞ 日本特定技能 ＞ 南韓 E-9 ≈ 台灣產業移工 ＞ 台灣家事移工。但看實際工作體驗差距會縮小：西班牙、義大利有非正式就業與逃避社保，捷克有派遣依賴；日、韓、台合法移工雖身分受限，多半有正式契約與保險。</div>
+<h3>各國勞動條件細節</h3>
+<div class="table-wrap"><table>
+<caption>同級六國勞動條件保障與弱點</caption>
+<thead><tr><th scope="col">國家</th><th scope="col">保障</th><th scope="col">弱點</th></tr></thead>
+<tbody>
+<tr><th scope="row">西班牙</th><td>全國最低工資、社保與失業保障；家事工 2022 年改革後納入失業保險、不得任意解僱，實際工時上限每週 40 小時 <a class="cite" id="cite-32-1" href="#source-32" aria-label="資料來源 32">[32]</a>。非歐盟許可第一年受職業與地區限制，滿 3 個月後同職業可換雇主，雇主嚴重違約可立即換 <a class="cite" id="cite-33-1" href="#source-33" aria-label="資料來源 33">[33]</a>；合法居留滿 5 年可申請長期居留 <a class="cite" id="cite-43-1" href="#source-43" aria-label="資料來源 43">[43]</a>。</td><td>農業、餐飲、家事服務仍有不少非正式就業。</td></tr>
+<tr><th scope="row">捷克</th><td>與捷克人同受勞動法、最低工資、同工同酬、每週 40 小時、至少 4 週年假 <a class="cite" id="cite-34-1" href="#source-34" aria-label="資料來源 34">[34]</a>。非歐盟員工卡原則上 6 個月後可換雇主，失業後 90 天找新工作；歐盟公民自由移動。</td><td>人力派遣、住宿交通依賴、語言障礙；烏克蘭人多臨時保護，長期確定性低。</td></tr>
+<tr><th scope="row">義大利</th><td>法律上與義大利人同享勞動與社保；無全國法定最低工資，但產業集體協約訂最低薪資，正常工時每週 40 小時、平均含加班不超過 48 小時、至少 4 週年假 <a class="cite" id="cite-35-1" href="#source-35" aria-label="資料來源 35">[35]</a>。失業不立即喪失許可，可在效期內、至少一年內找工作。住家照護每週上限 54 小時。</td><td>配額制度僵硬、行政延誤；農業與家事照護無契約、少報工時、低薪普遍 <a class="cite" id="cite-36-1" href="#source-36" aria-label="資料來源 36">[36]</a>。</td></tr>
+<tr><th scope="row">日本</th><td>特定技能 1 號薪資不得低於同等日本勞工，可同產業換雇主，雇主須生活支援且不得向勞工收費 <a class="cite" id="cite-37-1" href="#source-37" aria-label="資料來源 37">[37]</a>；2 號可無限續約、帶配偶子女、逐步走向永住。</td><td>1 號最長 5 年、原則不能帶家人；技能實習過去幾乎不能換雇主，2027 年新制才放寬 <a class="cite" id="cite-38-1" href="#source-38" aria-label="資料來源 38">[38]</a>。語言門檻與家庭分離時間長。</td></tr>
+<tr><th scope="row">南韓</th><td>E-9 適用最低工資與勞動基準法，一般工作每週上限 52 小時、加班費 1.5 倍 <a class="cite" id="cite-39-1" href="#source-39" aria-label="資料來源 39">[39]</a><a class="cite" id="cite-40-1" href="#source-40" aria-label="資料來源 40">[40]</a>；政府對政府招募，仲介費遠低於台灣。</td><td>簽證綁雇主與產業，換工作次數與理由受限；最長 4 年 10 個月，不能帶家人，無直接永住路徑；農漁業排除於一般工時與假日保障外。</td></tr>
+<tr><th scope="row">台灣</th><td>產業移工適用勞基法與最低工資，有勞健保 <a class="cite" id="cite-12-4" href="#source-12" aria-label="資料來源 12">[12]</a>。</td><td>家庭看護與幫傭不適用勞基法，底薪 2 萬元未與最低工資連動；不能自由換雇主；藍領年限原則 12 年、家庭看護最長 14 年；中階技術人力須雇主申請，永居薪資門檻高 <a class="cite" id="cite-41-1" href="#source-41" aria-label="資料來源 41">[41]</a>；招募費與每月服務費造成債務壓力 <a class="cite" id="cite-42-1" href="#source-42" aria-label="資料來源 42">[42]</a>。</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="chapter-6" aria-labelledby="chapter-6-title">
+<h2 id="chapter-6-title">6 犯罪統計：多數不是「移工犯罪率」</h2>
+<p>多數國家公布的是外國籍人士犯罪統計，不是專門針對移工，裡面可能含留學生、配偶、永久居民、難民、旅客與無證居留者。而且各國指標不同：嫌疑人、被起訴或定罪者、監獄受刑人占比，三者不能直接排名。受刑人占比尤其不等於犯罪率，還受羈押、量刑與遣返制度影響。下表十地並列，專項掃蕩逮捕另行標示，不與一般犯罪混算。</p>
+<div class="table-wrap"><table>
+<caption>十地犯罪統計指標與解讀限制</caption>
+<thead><tr><th scope="col">國家／地區</th><th scope="col">指標與結果</th><th scope="col">解讀限制</th></tr></thead>
+<tbody>
+<tr><th scope="row">台灣</th><td>2018–2024 年毒品、竊盜、公共危險、詐欺四類，外籍人士平均每月每 10 萬人約 24 名嫌疑人，本國人約 57 名 <a class="cite" id="cite-25-2" href="#source-25" aria-label="資料來源 25">[25]</a>。分項相對本國人：詐欺 23%、竊盜 28%、毒品 31%、公共危險 80%（以酒駕為主）。</td><td>全體外籍居民，非移工專屬。近年外籍嫌疑人絕對人數上升（2025 年 11,186 人），與外籍人口增加、詐欺查緝加強有關。</td></tr>
+<tr><th scope="row">南韓</th><td>2024 年外國籍每 10 萬人約 1,384 件，韓國籍約 3,120 件，本國人約為外國籍 2.25 倍 <a class="cite" id="cite-26-2" href="#source-26" aria-label="資料來源 26">[26]</a>。</td><td>警方嫌疑／案件口徑，含所有外國籍。</td></tr>
+<tr><th scope="row">新加坡</th><td>2025 年被捕者 23,580 人，外國人 6,443 人（27.3%）、新加坡人／永久居民／無國籍者 17,033 人 <a class="cite" id="cite-52-2" href="#source-52" aria-label="資料來源 52">[52]</a>。以 2025 年 6 月人口（非居民 1,906,700、居民 4,204,500）粗算，每 10 萬人被捕者外國人約 338 人、居民約 405 人 <a class="cite" id="cite-52-3" href="#source-52" aria-label="資料來源 52">[52]</a><a class="cite" id="cite-53-4" href="#source-53" aria-label="資料來源 53">[53]</a>；2015–2019 年 Work Permit 持有人平均每年 2,741 人被捕為嫌疑人 <a class="cite" id="cite-54-1" href="#source-54" aria-label="資料來源 54">[54]</a>。</td><td>粗算非官方公布率；被捕外國人可能含短期訪客，分母未含訪客流量，年齡性別未調整。外國人約占人口三成，占被捕者 27.3% 不等於風險較高；粗算被捕率低於居民。</td></tr>
+<tr><th scope="row">馬來西亞</th><td>2023 年 1–11 月移民／外國人被捕者 2,366 人，占全國犯罪指數相關被捕約 10.95%；竊盜 1,085 人、傷害／襲擊 377 人，主要國籍含印尼、緬甸、孟加拉、菲律賓、印度 <a class="cite" id="cite-55-2" href="#source-55" aria-label="資料來源 55">[55]</a>。警方另計外國人被捕 2024 年 33,136 人、2025 年 36,740 人（+10.9%），2024 年至 2026 年 10 月共 100,517 人，罪名含移民、賭博、竊盜、賣淫、人口販運與暴力犯罪 <a class="cite" id="cite-56-1" href="#source-56" aria-label="資料來源 56">[56]</a><a class="cite" id="cite-57-1" href="#source-57" aria-label="資料來源 57">[57]</a>。</td><td>政府明言不能直接讀作外國人犯罪率：缺同期外國人口分母，且被捕不等於定罪。指數犯罪約一成與合法外籍工作者占勞動力約一成二分母不同；大量逮捕受移民執法與專項行動影響，不可與 2023 年指數犯罪口徑混算。</td></tr>
+<tr><th scope="row">香港</th><td>2025 年警方被捕 31,082 人，內地訪客 2,046 人、其他訪客 1,249 人，合計 3,295 人（10.6%）<a class="cite" id="cite-58-2" href="#source-58" aria-label="資料來源 58">[58]</a>。2025 年底在囚 10,679 人，非香港居民 3,432 人（32.1%），其中內地／台灣／澳門居民 1,632 人（15.3%）、其他國籍 1,800 人（16.9%）<a class="cite" id="cite-59-1" href="#source-59" aria-label="資料來源 59">[59]</a>。</td><td>被捕數字是訪客口徑，不含外籍家庭傭工與輸入勞工；官方「香港居民」定義排除輸入勞工、家事工與領事人員，非香港居民含訪客、輸入勞工、家事工與移民被拘留者。監獄占比反映訪客流量、移民罪行、還押與身分定義；公開統計無家事工專屬犯罪率，不能推論菲律賓／印尼家事工風險高。</td></tr>
+<tr><th scope="row">泰國</th><td>外國籍受刑人占監獄人口 4.8%（2025 年中）<a class="cite" id="cite-60-2" href="#source-60" aria-label="資料來源 60">[60]</a>。2025 年 2 月 18–24 日全國專項行動逮捕 9,532 人：非法入境 6,239、逾期停留 875、非法工作 463，三項合計約 79.5%，另通緝 207、撤銷許可 120、其他 1,628；國籍以緬甸 4,879、寮國 1,699、柬埔寨 1,376 為多 <a class="cite" id="cite-61-1" href="#source-61" aria-label="資料來源 61">[61]</a>。</td><td>公開數字多為移民執法行動。外國籍受刑人 4.8% 低於登記移工占勞動力 7.65% <a class="cite" id="cite-7-4" href="#source-7" aria-label="資料來源 7">[7]</a>，但受刑人占比不是犯罪率；專項行動逮捕結構主要反映身分違規與執法強度。</td></tr>
+<tr><th scope="row">捷克</th><td>2024 年外國籍占被起訴人數約 12%，外國居民約占人口一成 <a class="cite" id="cite-27-1" href="#source-27" aria-label="資料來源 27">[27]</a>；嫌疑率外籍約 877／10 萬、捷克籍 696／10 萬，烏克蘭人 449／10 萬 <a class="cite" id="cite-28-1" href="#source-28" aria-label="資料來源 28">[28]</a>；外國籍占受刑人 8.2%。</td><td>嫌疑率略高、受刑人占比略低；烏克蘭人明顯低於捷克人。</td></tr>
+<tr><th scope="row">西班牙</th><td>2025 年成年定罪者，外國籍每 1,000 名成年居民 15.3 人，西班牙籍 6.1 人，約 2.5 倍 <a class="cite" id="cite-29-1" href="#source-29" aria-label="資料來源 29">[29]</a>；外國籍占受刑人約三分之一。</td><td>定罪口徑；年齡性別結構差異大，未調整前差距會被放大。</td></tr>
+<tr><th scope="row">義大利</th><td>2024 年外國籍約占人口 8.9%，占受刑人 32.0% <a class="cite" id="cite-30-1" href="#source-30" aria-label="資料來源 30">[30]</a>。</td><td>司法系統過度代表；不能直接說犯罪率是本國人 3.6 倍。</td></tr>
+<tr><th scope="row">日本</th><td>2025 年刑法案件嫌疑人中，外國籍占 5.7% <a class="cite" id="cite-31-1" href="#source-31" aria-label="資料來源 31">[31]</a>。</td><td>含短期訪客，分母有問題；警方提醒年齡、停留目的與時間不同，很難直接與日本人比較 <a class="cite" id="cite-31-2" href="#source-31" aria-label="資料來源 31">[31]</a>。</td></tr>
+</tbody></table></div>
+<h3>犯罪數字該怎麼讀</h3>
+<ul>
+<li>台灣、南韓、新加坡這種以合法、限期、綁雇主為主的移工制度，紀錄上的外籍被捕／嫌疑率低於本國人或居民（新加坡為本報告粗算）。<a class="cite" id="cite-25-3" href="#source-25" aria-label="資料來源 25">[25]</a><a class="cite" id="cite-26-3" href="#source-26" aria-label="資料來源 26">[26]</a><a class="cite" id="cite-52-4" href="#source-52" aria-label="資料來源 52">[52]</a><a class="cite" id="cite-53-5" href="#source-53" aria-label="資料來源 53">[53]</a></li>
+<li>馬來西亞、香港、泰國的公開數字高度受移民執法、訪客與身分定義影響：馬來西亞指數犯罪被捕約一成、香港非香港居民在囚約三成、泰國外國籍受刑人 4.8%，三者指標完全不同，不能排名。<a class="cite" id="cite-55-3" href="#source-55" aria-label="資料來源 55">[55]</a><a class="cite" id="cite-58-3" href="#source-58" aria-label="資料來源 58">[58]</a><a class="cite" id="cite-59-2" href="#source-59" aria-label="資料來源 59">[59]</a><a class="cite" id="cite-60-3" href="#source-60" aria-label="資料來源 60">[60]</a></li>
+<li>西班牙、義大利的外國籍人口含大量長期定居者、難民與無證者，在定罪與監獄統計中明顯過度代表。<a class="cite" id="cite-29-2" href="#source-29" aria-label="資料來源 29">[29]</a><a class="cite" id="cite-30-2" href="#source-30" aria-label="資料來源 30">[30]</a></li>
+<li>捷克大致接近：嫌疑率略高、受刑人占比略低，且最大外籍群體烏克蘭人的嫌疑率反而明顯低於捷克人 <a class="cite" id="cite-27-2" href="#source-27" aria-label="資料來源 27">[27]</a><a class="cite" id="cite-28-2" href="#source-28" aria-label="資料來源 28">[28]</a>。</li>
+<li>跨國比較必須先調整年齡、性別、收入、居住地區與居留身分，否則容易把人口結構與執法差異誤讀成國籍差異。</li>
+<li><strong>不能推論的事：</strong>不能用全體外國籍統計推論單一國籍移工的犯罪率，也不能用受刑人占比推論犯罪率，更不能用絕對人數上升直接推論「治安惡化」，也不能把專項掃蕩逮捕數當一般犯罪率——分母人口與執法強度同時在變。</li>
+</ul>
+<p>若要進一步拆解台灣，應分別看產業移工、社福移工、失聯移工各自涉案類型與比例，並以各自人口為分母；現有公開統計多以全體外籍人士為單位；新加坡、馬來西亞、香港、泰國同樣缺乏可直接比較的移工專屬犯罪率，這是目前最大的資料缺口。</p>
+</section>
+
+<section id="chapter-7" aria-labelledby="chapter-7-title">
+<h2 id="chapter-7-title">7 總結論</h2>
+<ul>
+<li><strong>依賴程度：</strong>台灣在全球與亞洲不高，在經濟同級國家中偏低；但部門與來源高度集中——製造加家庭照護約八成、來源只有四國、製造業移工約達本國受僱人數 19%。</li>
+<li><strong>人口結構：</strong>台灣中位年齡 44.8 歲、65 歲以上占 20.1%，2050 年老年扶養比推估 73.1，與日本、南韓同屬老化驅動；馬來西亞年輕卻大量用移工、新加坡被非居民拉年輕，提醒需求不只由老化決定。<a class="cite" id="cite-62-8" href="#source-62" aria-label="資料來源 62">[62]</a><a class="cite" id="cite-63-7" href="#source-63" aria-label="資料來源 63">[63]</a></li>
+<li><strong>工作與來源：</strong>東亞以製造為核心、南歐以旅宿農業營建家事為主、捷克製造物流派遣並重；來源由鄰近、語言歷史、制度名單三力量塑造。</li>
+<li><strong>薪資差距：</strong>原始差距各國普遍約 25–35%，台灣產業移工約三到四成屬偏大；家事工不適用最低工資、長工時與招募債務，是台灣更突出的問題。</li>
+<li><strong>照護模式：</strong>日韓照護需求不低，差別在制度——台灣以住家移工填補公共長照時數與夜間缺口，日韓以長照保險購買本國照服員的分段與機構服務（見<a href="#care-models">照護模式一節</a>）。<a class="cite" id="cite-64-5" href="#source-64" aria-label="資料來源 64">[64]</a><a class="cite" id="cite-65-5" href="#source-65" aria-label="資料來源 65">[65]</a><a class="cite" id="cite-68-5" href="#source-68" aria-label="資料來源 68">[68]</a></li>
+<li><strong>勞動條件：</strong>核心差別在身分是否綁雇主、能否定居帶家人、家事工是否同等保護。台灣改革重點是家事工納入勞動法、降低招募債務、放寬換雇主、讓長期工作者有可行的居留與家庭生活路徑。</li>
+<li><strong>犯罪：</strong>不能用國籍標籤概括。台韓外籍嫌疑率低於本國人；西義在定罪與監獄統計過度代表，但指標與人口結構不同，不可直接排名。</li>
+</ul>
+<div class="callout">換句話說，討論台灣移工政策時，真正需要回答的不是「要不要更多移工」這個總量問題，而是：集中在哪些部門、來自哪些國家、以什麼身分條件工作、能不能換雇主與安頓家庭。比例只是起點，結構才是問題所在。</div>
+<h3>資料限制</h3>
+<p>本報告為二手彙整：部分數字來自官方統計，部分來自研究與媒體整理，文末逐項標示。跨國百分比口徑不同，已在表旁註明；由原始人數換算的占比已標示。勞動條件矩陣為定性歸納，非官方評分。查閱日期為 2026 年 12 月 20 日，之後官方修訂不在本報告範圍。</p>
+</section>
+<section id="sources" aria-labelledby="sources-title">
+<h2 id="sources-title">資料來源與口徑註記</h2>
+<p>查閱日期：2026 年 12 月 20 日。標示「整理」者為二手整理來源，原始機構已註明；百分比為作者依原始人數計算者，已於內文標示。</p>
+<ol class="sources">
+<li id="source-1">WTW，Paying for diverse talent in the Middle East，2025。 <a href="https://www.wtwco.com/en-sa/insights/2025/04/paying-for-diverse-talent-in-the-middle-east" rel="noopener noreferrer">https://www.wtwco.com/en-sa/insights/2025/04/paying-for-diverse-talent-in-the-middle-east</a><a class="back" href="#cite-1-1" aria-label="回到正文引用 1">↩ 回到正文</a></li>
+<li id="source-2">台灣勞動部，國際勞動統計表 3-11 外籍勞動力，2025。 <a href="https://statdb.mol.gov.tw/html/nat/114/114table3-11.pdf" rel="noopener noreferrer">https://statdb.mol.gov.tw/html/nat/114/114table3-11.pdf</a><a class="back" href="#cite-2-1" aria-label="回到正文引用 2">↩ 回到正文</a></li>
+<li id="source-3">UN DESA International Migrant Stock 2024（World Bank WDI），Geogra 整理，2024。 <a href="https://geogra.org/en/statistical-map/international-migrants/" rel="noopener noreferrer">https://geogra.org/en/statistical-map/international-migrants/</a><a class="back" href="#cite-3-1" aria-label="回到正文引用 3">↩ 回到正文</a></li>
+<li id="source-4">LabourBooking，Maldives Foreign Worker Statistics（整理，原始為馬爾地夫統計局 2022 普查）。 <a href="https://labourbooking.com/insights/maldives-foreign-worker-statistics.html" rel="noopener noreferrer">https://labourbooking.com/insights/maldives-foreign-worker-statistics.html</a><a class="back" href="#cite-4-1" aria-label="回到正文引用 4">↩ 回到正文</a></li>
+<li id="source-5">New Straits Times，We need foreign workers but never lower standards，2026（引馬來西亞統計局／EPF）。 <a href="https://www.nst.com.my/opinion/columnists/2026/12/1598309/we-need-foreign-workers-never-lower-standards" rel="noopener noreferrer">https://www.nst.com.my/opinion/columnists/2026/12/1598309/we-need-foreign-workers-never-lower-standards</a><a class="back" href="#cite-5-1" aria-label="回到正文引用 5">↩ 回到正文</a></li>
+<li id="source-6">LabourBooking，Hong Kong Foreign Worker Statistics（整理，原始為香港政府統計處／立法會）。 <a href="https://labourbooking.com/insights/hong-kong-foreign-worker-statistics.html" rel="noopener noreferrer">https://labourbooking.com/insights/hong-kong-foreign-worker-statistics.html</a><a class="back" href="#cite-6-1" aria-label="回到正文引用 6">↩ 回到正文</a></li>
+<li id="source-7">Thai PBS World，Thailand&#x27;s migrant workforce heavily reliant on Myanmar labour，2026（引泰國勞動部就業廳 2026 年 9 月許可）。 <a href="https://www.thaipbsworld.com/around-thailand/572429" rel="noopener noreferrer">https://www.thaipbsworld.com/around-thailand/572429</a><a class="back" href="#cite-7-1" aria-label="回到正文引用 7">↩ 回到正文</a></li>
+<li id="source-8">IMF，World Economic Outlook DataMapper，2025 年名目與 PPP 人均 GDP。名目：<a href="https://www.imf.org/external/datamapper/NGDPDPC@WEO/DZA/AGO?year=2025" rel="noopener noreferrer">https://www.imf.org/external/datamapper/NGDPDPC@WEO/DZA/AGO?year=2025</a>；PPP：<a href="https://www.imf.org/external/datamapper/PPPPC@WEO/EGY?year=2025" rel="noopener noreferrer">https://www.imf.org/external/datamapper/PPPPC@WEO/EGY?year=2025</a><a class="back" href="#cite-8-1" aria-label="回到正文引用 8">↩ 回到正文</a></li>
+<li id="source-9">台灣勞動部，表 13-5 引進移工在臺人數－按開放項目及國籍分，2025 年底。 <a href="https://statdb.mol.gov.tw/html/year/year14/313050.pdf" rel="noopener noreferrer">https://statdb.mol.gov.tw/html/year/year14/313050.pdf</a><a class="back" href="#cite-9-1" aria-label="回到正文引用 9">↩ 回到正文</a></li>
+<li id="source-10">台灣勞動部，表 13-4 引進移工在臺人數－按核配行業及國籍分，2025 年底。 <a href="https://statdb.mol.gov.tw/html/year/year14/313040.pdf" rel="noopener noreferrer">https://statdb.mol.gov.tw/html/year/year14/313040.pdf</a><a class="back" href="#cite-10-1" aria-label="回到正文引用 10">↩ 回到正文</a></li>
+<li id="source-11">國家人權委員會委託研究，台灣產業移工管制與保障之研究（2021 年 6 月薪資工時比較）。 <a href="https://nhrc-ws.cy.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvT2xkRmlsZS9Db250ZW50L1VwbG9hZHMvUHVibGljQXJlYS85MDMwYjZlMy02MWNmLTRiZTYtYTIzMS1jNWIxZjMxMzNjZGMucGRm&amp;n=MTEw5bm0MDgu6Ie654Gj55Si5qWt56e75bel566h5Yi26IiH5L%2Bd6Zqc5LmL5q%2BU6LyD56CU56m2LnBkZg%3D%3D&amp;icon=..pdf" rel="noopener noreferrer">https://nhrc-ws.cy.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvT2xkRmlsZS9Db250ZW50L1VwbG9hZHMvUHVibGljQXJlYS85MDMwYjZlMy02MWNmLTRiZTYtYTIzMS1jNWIxZjMxMzNjZGMucGRm&amp;n=MTEw5bm0MDgu6Ie654Gj55Si5qWt56e75bel566h5Yi26IiH5L%2Bd6Zqc5LmL5q%2BU6LyD56CU56m2LnBkZg%3D%3D&amp;icon=..pdf</a><a class="back" href="#cite-11-1" aria-label="回到正文引用 11">↩ 回到正文</a></li>
+<li id="source-12">中央社報導轉載，勞動部 114 年移工管理及運用調查，2026。 <a href="https://www.ocac.gov.tw/OCAC/SubSites/Pages/Detail.aspx?site=39a3d2d9-f2ab-42ae-815b-017a9f6939d9&amp;nodeid=1942&amp;pid=82856498" rel="noopener noreferrer">https://www.ocac.gov.tw/OCAC/SubSites/Pages/Detail.aspx?site=39a3d2d9-f2ab-42ae-815b-017a9f6939d9&amp;nodeid=1942&amp;pid=82856498</a><a class="back" href="#cite-12-1" aria-label="回到正文引用 12">↩ 回到正文</a></li>
+<li id="source-13">西班牙政府（La Moncloa），Foreign contributors，2025。 <a href="https://www.lamoncloa.gob.es/lang/en/gobierno/news/Paginas/2025/20251217-foreign-contributors.aspx?qfr=131" rel="noopener noreferrer">https://www.lamoncloa.gob.es/lang/en/gobierno/news/Paginas/2025/20251217-foreign-contributors.aspx?qfr=131</a><a class="back" href="#cite-13-1" aria-label="回到正文引用 13">↩ 回到正文</a></li>
+<li id="source-14">西班牙政府代表團（MPTMD），La afiliación de extranjeros en la Comunidad de Madrid aumentó，2026（2025 年底社保）。 <a href="https://mptmd.gob.es/en/portal/delegaciones_gobierno/delegaciones/madrid/actualidad/2026/la-afiliacion-de-extranjeros-en-la-comunidad-de-madrid-aumento-m" rel="noopener noreferrer">https://mptmd.gob.es/en/portal/delegaciones_gobierno/delegaciones/madrid/actualidad/2026/la-afiliacion-de-extranjeros-en-la-comunidad-de-madrid-aumento-m</a><a class="back" href="#cite-14-1" aria-label="回到正文引用 14">↩ 回到正文</a></li>
+<li id="source-15">UC Irvine／Nature 研究新聞稿，Immigrant workers earn 18 percent less，2025（西班牙第一代差距 29.9%）。 <a href="https://www.socsci.uci.edu/newsevents/news/2025/2025-07-16-penner-workforce-study.php" rel="noopener noreferrer">https://www.socsci.uci.edu/newsevents/news/2025/2025-07-16-penner-workforce-study.php</a><a class="back" href="#cite-15-1" aria-label="回到正文引用 15">↩ 回到正文</a></li>
+<li id="source-16">Rivista Italiana di Economia Demografia e Statistica，How the foreigners&#x27; occupations in Italy are evolving，2026（2024 就業）。 <a href="https://www.rieds-journal.org/rieds/article/download/506/400" rel="noopener noreferrer">https://www.rieds-journal.org/rieds/article/download/506/400</a><a class="back" href="#cite-16-1" aria-label="回到正文引用 16">↩ 回到正文</a></li>
+<li id="source-17">帕多瓦大學人權中心，The wage gap of foreign workers in Italy（EU-SILC 2023）。 <a href="https://unipd-centrodirittiumani.it/en/topics/the-wage-gap-of-foreign-workers-in-italy" rel="noopener noreferrer">https://unipd-centrodirittiumani.it/en/topics/the-wage-gap-of-foreign-workers-in-italy</a><a class="back" href="#cite-17-1" aria-label="回到正文引用 17">↩ 回到正文</a></li>
+<li id="source-18">捷克統計局，Foreigners in the labour market 分析，2026。 <a href="https://csu.gov.cz/docs/107508/76f0a6ab-6946-d22c-2080-49462aa80902/apmz030626_analyza.pdf?version=1.0" rel="noopener noreferrer">https://csu.gov.cz/docs/107508/76f0a6ab-6946-d22c-2080-49462aa80902/apmz030626_analyza.pdf?version=1.0</a><a class="back" href="#cite-18-1" aria-label="回到正文引用 18">↩ 回到正文</a></li>
+<li id="source-19">LabourBooking，Czechia Foreign Worker Statistics（整理，原始為捷克統計局／勞動部，2025 年底）。 <a href="https://labourbooking.com/insights/czechia-foreign-worker-statistics.html" rel="noopener noreferrer">https://labourbooking.com/insights/czechia-foreign-worker-statistics.html</a><a class="back" href="#cite-19-1" aria-label="回到正文引用 19">↩ 回到正文</a></li>
+<li id="source-20">Yonhap，No. of foreign workers rises to record 1.1 mln in 2025，2025。 <a href="https://en.yna.co.kr/view/AEN20251218006300320" rel="noopener noreferrer">https://en.yna.co.kr/view/AEN20251218006300320</a><a class="back" href="#cite-20-1" aria-label="回到正文引用 20">↩ 回到正文</a></li>
+<li id="source-21">韓國銀行，The Immigrant Wage Gap and Assimilation in Korea，Working Paper 2021-16。 <a href="https://www.bok.or.kr/eng/bbs/E0002902/view.do?nttId=10067002&amp;menuNo=400206&amp;pageIndex=4" rel="noopener noreferrer">https://www.bok.or.kr/eng/bbs/E0002902/view.do?nttId=10067002&amp;menuNo=400206&amp;pageIndex=4</a><a class="back" href="#cite-21-1" aria-label="回到正文引用 21">↩ 回到正文</a></li>
+<li id="source-22">Korea Times，Foreign workers underpaid，2015（OECD Employment Outlook 2015）。 <a href="https://www.koreatimes.co.kr/southkorea/20150909/foreign-workers-underpaid" rel="noopener noreferrer">https://www.koreatimes.co.kr/southkorea/20150909/foreign-workers-underpaid</a><a class="back" href="#cite-22-1" aria-label="回到正文引用 22">↩ 回到正文</a></li>
+<li id="source-23">Nippon.com，Foreign workers in Japan，2025 年 10 月（引厚生勞動省）。 <a href="https://www.nippon.com/en/articles/-/19213" rel="noopener noreferrer">https://www.nippon.com/en/articles/-/19213</a><a class="back" href="#cite-23-1" aria-label="回到正文引用 23">↩ 回到正文</a></li>
+<li id="source-24">Hashimoto et al.，Foreign-Native Wage Differentials in Japan，IZA DP 18762，2026。 <a href="https://docs.iza.org/dp18762.pdf" rel="noopener noreferrer">https://docs.iza.org/dp18762.pdf</a><a class="back" href="#cite-24-1" aria-label="回到正文引用 24">↩ 回到正文</a></li>
+<li id="source-25">洪以儒，移工帶來治安問題？亞太區域情勢月刊，2026（2018–2024）。 <a href="https://international.tier.org.tw/files/ARSM/709584009864286208.pdf" rel="noopener noreferrer">https://international.tier.org.tw/files/ARSM/709584009864286208.pdf</a><a class="back" href="#cite-25-1" aria-label="回到正文引用 25">↩ 回到正文</a></li>
+<li id="source-26">Korea Times，Civic groups denounce proposed bill on foreign crime data，2026（2024 警方資料）。 <a href="https://www.koreatimes.co.kr/southkorea/politics/20260108/civic-groups-denounce-proposed-bill-to-release-crime-data-on-foreign-nationals" rel="noopener noreferrer">https://www.koreatimes.co.kr/southkorea/politics/20260108/civic-groups-denounce-proposed-bill-to-release-crime-data-on-foreign-nationals</a><a class="back" href="#cite-26-1" aria-label="回到正文引用 26">↩ 回到正文</a></li>
+<li id="source-27">捷克統計局，Criminality of foreigners，2024。 <a href="https://csu.gov.cz/criminality-of-foreigners" rel="noopener noreferrer">https://csu.gov.cz/criminality-of-foreigners</a><a class="back" href="#cite-27-1" aria-label="回到正文引用 27">↩ 回到正文</a></li>
+<li id="source-28">Truthmeter／BIC，Has the influx of Ukrainian refugees sparked a crime wave，2026（捷克嫌疑率換算）。 <a href="https://truthmeter.mk/has-the-influx-of-ukrainian-refugees-to-europe-sparked-a-crime-wave/" rel="noopener noreferrer">https://truthmeter.mk/has-the-influx-of-ukrainian-refugees-to-europe-sparked-a-crime-wave/</a><a class="back" href="#cite-28-1" aria-label="回到正文引用 28">↩ 回到正文</a></li>
+<li id="source-29">西班牙國家統計局 INE，Statistics on the Convicted Population 2025，2026。 <a href="https://Ine.es/dyngs/Prensa/en/EPCAEPCM2025.pdf" rel="noopener noreferrer">https://Ine.es/dyngs/Prensa/en/EPCAEPCM2025.pdf</a><a class="back" href="#cite-29-1" aria-label="回到正文引用 29">↩ 回到正文</a></li>
+<li id="source-30">NumbersDeck，Italy migrant crime and foreign prisoner statistics（整理，原始為 Eurostat crim_pris_ctz，2024）。 <a href="https://www.numbersdeck.com/europe-immigration-crime/italy" rel="noopener noreferrer">https://www.numbersdeck.com/europe-immigration-crime/italy</a><a class="back" href="#cite-30-1" aria-label="回到正文引用 30">↩ 回到正文</a></li>
+<li id="source-31">Japan Reference，Crime involving foreign nationals in Japan（整理，原始為日本警察廳 2025）。 <a href="https://jref.com/articles/crime-involving-foreign-nationals-in-japan.1120/" rel="noopener noreferrer">https://jref.com/articles/crime-involving-foreign-nationals-in-japan.1120/</a><a class="back" href="#cite-31-1" aria-label="回到正文引用 31">↩ 回到正文</a></li>
+<li id="source-32">ILO，Spain approves law improving working conditions and social security（家事工），2022。 <a href="https://www.ilo.org/resource/news/spain-approves-law-improving-working-conditions-and-social-security" rel="noopener noreferrer">https://www.ilo.org/resource/news/spain-approves-law-improving-working-conditions-and-social-security</a><a class="back" href="#cite-32-1" aria-label="回到正文引用 32">↩ 回到正文</a></li>
+<li id="source-33">GuiaExtranjeros，Cambio de empleador, permiso de trabajo（西班牙換雇主整理）。 <a href="https://guiaextranjeros.es/en/cambio-de-empleador-permiso-de-trabajo/" rel="noopener noreferrer">https://guiaextranjeros.es/en/cambio-de-empleador-permiso-de-trabajo/</a><a class="back" href="#cite-33-1" aria-label="回到正文引用 33">↩ 回到正文</a></li>
+<li id="source-34">RolesAbroad，Minimum wage and worker rights for foreigners in Czechia（整理）。 <a href="https://rolesabroad.com/guides/minimum-wage-and-worker-rights-for-foreigners-in-czechia/" rel="noopener noreferrer">https://rolesabroad.com/guides/minimum-wage-and-worker-rights-for-foreigners-in-czechia/</a><a class="back" href="#cite-34-1" aria-label="回到正文引用 34">↩ 回到正文</a></li>
+<li id="source-35">RolesAbroad，Minimum wage and worker rights for foreigners in Italy（整理）。 <a href="https://rolesabroad.com/guides/minimum-wage-and-worker-rights-for-foreigners-in-italy/" rel="noopener noreferrer">https://rolesabroad.com/guides/minimum-wage-and-worker-rights-for-foreigners-in-italy/</a><a class="back" href="#cite-35-1" aria-label="回到正文引用 35">↩ 回到正文</a></li>
+<li id="source-36">Breaking the cycle of irregularity in Italy，Zenodo，2026。 <a href="https://zenodo.org/records/19854591/files/Breaking%20the%20cycle%20of%20irregularity%20in%20Italy%20-%20Evidence%20and%20policy%20proposals%20to%20promote%20regular%20and%20safe%20pathways%20for%20migrant%20people.pdf" rel="noopener noreferrer">https://zenodo.org/records/19854591/files/Breaking%20the%20cycle%20of%20irregularity%20in%20Italy%20-%20Evidence%20and%20policy%20proposals%20to%20promote%20regular%20and%20safe%20pathways%20for%20migrant%20people.pdf</a><a class="back" href="#cite-36-1" aria-label="回到正文引用 36">↩ 回到正文</a></li>
+<li id="source-37">IMMI.FYI，Specified Skilled Worker (i)（日本特定技能整理）。 <a href="https://immi.fyi/jp/statuses/specified-skilled-i" rel="noopener noreferrer">https://immi.fyi/jp/statuses/specified-skilled-i</a><a class="back" href="#cite-37-1" aria-label="回到正文引用 37">↩ 回到正文</a></li>
+<li id="source-38">Lo-Pal，Japan Ikusei Shuro 2027 foreigner guide（整理）。 <a href="https://lo-pal.app/guide/en/japan-ikusei-shuro-2027-foreigner-guide" rel="noopener noreferrer">https://lo-pal.app/guide/en/japan-ikusei-shuro-2027-foreigner-guide</a><a class="back" href="#cite-38-1" aria-label="回到正文引用 38">↩ 回到正文</a></li>
+<li id="source-39">SeoulStart，E9 worker rights（南韓 E-9 整理）。 <a href="https://seoulstart.com/guides/e9-worker-rights" rel="noopener noreferrer">https://seoulstart.com/guides/e9-worker-rights</a><a class="back" href="#cite-39-1" aria-label="回到正文引用 39">↩ 回到正文</a></li>
+<li id="source-40">Musafir，South Korea pathway（整理）。 <a href="https://musafir.work/en/pathways/south-korea/" rel="noopener noreferrer">https://musafir.work/en/pathways/south-korea/</a><a class="back" href="#cite-40-1" aria-label="回到正文引用 40">↩ 回到正文</a></li>
+<li id="source-41">台灣國際勞工協會 TIWA，拒絕中階政策詐騙、團結廢除藍領年限（新聞稿）。 <a href="https://tiwa.org.tw/%e3%80%90ment%e6%96%b0%e8%81%9e%e7%a8%bf%e3%80%91%e6%8b%92%e7%b5%95%e4%b8%ad%e9%9a%8e%e6%94%bf%e7%ad%96%e8%a9%90%e9%a8%99-%e5%9c%98%e7%b5%90%e5%bb%a2%e9%99%a4%e8%97%8d%e9%a0%98%e5%b9%b4%e9%99%90/" rel="noopener noreferrer">https://tiwa.org.tw/%e3%80%90ment%e6%96%b0%e8%81%9e%e7%a8%bf%e3%80%91%e6%8b%92%e7%b5%95%e4%b8%ad%e9%9a%8e%e6%94%bf%e7%ad%96%e8%a9%90%e9%a8%99-%e5%9c%98%e7%b5%90%e5%bb%a2%e9%99%a4%e8%97%8d%e9%a0%98%e5%b9%b4%e9%99%90/</a><a class="back" href="#cite-41-1" aria-label="回到正文引用 41">↩ 回到正文</a></li>
+<li id="source-42">Foreign Policy Thoughts，Brokered Out（台灣招募費整理）。 <a href="https://foreignpolicythoughts.substack.com/p/brokered-out" rel="noopener noreferrer">https://foreignpolicythoughts.substack.com/p/brokered-out</a><a class="back" href="#cite-42-1" aria-label="回到正文引用 42">↩ 回到正文</a></li>
+<li id="source-43">歐洲議會，Revision of Long-Term Residents Directive。 <a href="https://www.europarl.europa.eu/legislative-train/spotlight-JD%2023-24/file-revision-of-long-term-residents-directive" rel="noopener noreferrer">https://www.europarl.europa.eu/legislative-train/spotlight-JD%2023-24/file-revision-of-long-term-residents-directive</a><a class="back" href="#cite-43-1" aria-label="回到正文引用 43">↩ 回到正文</a></li>
+<li id="source-44">Singapore Ministry of Manpower，Foreign workforce numbers，2025 年底（外國勞動力總數與家事移工 316,900）。 <a href="https://www.mom.gov.sg/foreign-workforce-numbers" rel="noopener noreferrer">https://www.mom.gov.sg/foreign-workforce-numbers</a><a class="back" href="#cite-44-1" aria-label="回到正文引用 44">↩ 回到正文</a></li>
+<li id="source-45">Singapore Ministry of Manpower，Written Answer on Malaysian WP holders，2020-01-06（官方不公布國籍分布）。 <a href="https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2020/0106-written-answer-by-mrs-josephine-teo-minister-for-manpower-to-pq-on-malaysian-wp-holders" rel="noopener noreferrer">https://www.mom.gov.sg/newsroom/parliament-questions-and-replies/2020/0106-written-answer-by-mrs-josephine-teo-minister-for-manpower-to-pq-on-malaysian-wp-holders</a><a class="back" href="#cite-45-1" aria-label="回到正文引用 45">↩ 回到正文</a></li>
+<li id="source-46">Singapore Ministry of Manpower，Marine shipyard sector: Work Permit requirements（核准來源國清單，含 2025 年新增不丹、柬埔寨、寮國）。 <a href="https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/marine-sector-requirements" rel="noopener noreferrer">https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/sector-specific-rules/marine-sector-requirements</a><a class="back" href="#cite-46-1" aria-label="回到正文引用 46">↩ 回到正文</a></li>
+<li id="source-47">The Straits Times，新加坡家事移工主要來源印尼、菲律賓、緬甸（2025 年底 316,900）。 <a href="https://www.straitstimes.com/asia/se-asia/a-teen-noticed-sacrifices-of-indonesian-helpers-his-initiative-to-help-now-reaches-beyond-singapore" rel="noopener noreferrer">https://www.straitstimes.com/asia/se-asia/a-teen-noticed-sacrifices-of-indonesian-helpers-his-initiative-to-help-now-reaches-beyond-singapore</a><a class="back" href="#cite-47-1" aria-label="回到正文引用 47">↩ 回到正文</a></li>
+<li id="source-48">New Straits Times，Steven Sim: Malaysia&#x27;s foreign workforce totals over 2.14mil，2025（轉載人力資源部國會答覆，2025-06-30）。 <a href="https://revamp.nst.com.my/amp/news/nation/2025/08/1266787/steven-sim-malaysias-foreign-workforce-totals-over-214mil" rel="noopener noreferrer">https://revamp.nst.com.my/amp/news/nation/2025/08/1266787/steven-sim-malaysias-foreign-workforce-totals-over-214mil</a><a class="back" href="#cite-48-1" aria-label="回到正文引用 48">↩ 回到正文</a></li>
+<li id="source-49">The Star（經 NewsWav 轉載），馬來西亞完整前六來源（媒體轉載官方國會答覆）。 <a href="https://newswav.com/article/m-sia-home-to-over-two-million-foreign-workers-mainly-bangladeshi-A2508_u4aBsm" rel="noopener noreferrer">https://newswav.com/article/m-sia-home-to-over-two-million-foreign-workers-mainly-bangladeshi-A2508_u4aBsm</a><a class="back" href="#cite-49-1" aria-label="回到正文引用 49">↩ 回到正文</a></li>
+<li id="source-50">HelperDocs，香港外籍家庭傭工國籍整理，2025 年底（整理入境處開放數據）。 <a href="https://www.helperdocs.com/en/blog/filipino-vs-indonesian-domestic-helper-hong-kong" rel="noopener noreferrer">https://www.helperdocs.com/en/blog/filipino-vs-indonesian-domestic-helper-hong-kong</a><a class="back" href="#cite-50-1" aria-label="回到正文引用 50">↩ 回到正文</a></li>
+<li id="source-51">香港入境事務處，Annual Report 2024，Chapter 2（菲律賓約 55%、印尼約 42%）。 <a href="https://www.immd.gov.hk/publications/a_report_2024/en/chapter2.html" rel="noopener noreferrer">https://www.immd.gov.hk/publications/a_report_2024/en/chapter2.html</a><a class="back" href="#cite-51-1" aria-label="回到正文引用 51">↩ 回到正文</a></li>
+<li id="source-52">Singapore Department of Statistics，Persons Arrested by Sex, According to Residential Status and Broad Age Group, Annual，data.gov.sg。 <a href="https://data.gov.sg/datasets/d_1f0bc0a09aee736864d18d2e184b70eb/view" rel="noopener noreferrer">https://data.gov.sg/datasets/d_1f0bc0a09aee736864d18d2e184b70eb/view</a><a class="back" href="#cite-52-1" aria-label="回到正文引用 52">↩ 回到正文</a></li>
+<li id="source-53">National Population and Talent Division et al.，Population in Brief 2025（2025 年 6 月居民 4,204,500、非居民 1,906,700）。 <a href="https://isomer-user-content.by.gov.sg/520/e93d841f-a313-4ca9-b61c-d48079ed7f8c/Population_in_Brief_2025.pdf" rel="noopener noreferrer">https://isomer-user-content.by.gov.sg/520/e93d841f-a313-4ca9-b61c-d48079ed7f8c/Population_in_Brief_2025.pdf</a><a class="back" href="#cite-53-1" aria-label="回到正文引用 53">↩ 回到正文</a></li>
+<li id="source-54">K. Shanmugam ministerial statement，2020-11-04，轉載頁（2015–2019 年 Work Permit 持有人平均每年 2,741 人被捕）。 <a href="https://petir.sg/2020/11/20/in-session-k-shanmugams-ministerial-statement-on-parti-liyani-v-public-prosecutor-part-3/" rel="noopener noreferrer">https://petir.sg/2020/11/20/in-session-k-shanmugams-ministerial-statement-on-parti-liyani-v-public-prosecutor-part-3/</a><a class="back" href="#cite-54-1" aria-label="回到正文引用 54">↩ 回到正文</a></li>
+<li id="source-55">New Straits Times，Immigrant arrests jump to nearly 11pct in the National Crime Index，2023-12-30。 <a href="https://www.nst.com.my/news/nation/2023/12/995451/immigrant-arrests-jump-nearly-11pct-national-crime-index-igp-warns" rel="noopener noreferrer">https://www.nst.com.my/news/nation/2023/12/995451/immigrant-arrests-jump-nearly-11pct-national-crime-index-igp-warns</a><a class="back" href="#cite-55-1" aria-label="回到正文引用 55">↩ 回到正文</a></li>
+<li id="source-56">New Straits Times，Nearly 97,000 foreigners arrested for crimes since 2024，2026-11-14。 <a href="https://www.nst.com.my/amp/news/nation/2026/11/1577253/nearly-97000-foreigners-arrested-crimes-2024" rel="noopener noreferrer">https://www.nst.com.my/amp/news/nation/2026/11/1577253/nearly-97000-foreigners-arrested-crimes-2024</a><a class="back" href="#cite-56-1" aria-label="回到正文引用 56">↩ 回到正文</a></li>
+<li id="source-57">New Straits Times，Digital passes cut fake work permit stickers by 90pct，2026-11-19（100,517 人與政府提醒不能讀作犯罪率）。 <a href="https://www.nst.com.my/news/nation/2026/11/1581167/digital-passes-cut-fake-work-permit-stickers-90pct" rel="noopener noreferrer">https://www.nst.com.my/news/nation/2026/11/1581167/digital-passes-cut-fake-work-permit-stickers-90pct</a><a class="back" href="#cite-57-1" aria-label="回到正文引用 57">↩ 回到正文</a></li>
+<li id="source-58">Hong Kong Police Force，Crime Situation for Overall Hong Kong (2025)。 <a href="https://gia.info.gov.hk/general/202602/11/P2026021100763_532760_1_1770806232842.pdf" rel="noopener noreferrer">https://gia.info.gov.hk/general/202602/11/P2026021100763_532760_1_1770806232842.pdf</a><a class="back" href="#cite-58-1" aria-label="回到正文引用 58">↩ 回到正文</a></li>
+<li id="source-59">Hong Kong Correctional Services Department，Number of persons under CSD management。 <a href="https://www.csd.gov.hk/english/statistics/ins_mgt/npuc.html" rel="noopener noreferrer">https://www.csd.gov.hk/english/statistics/ins_mgt/npuc.html</a><a class="back" href="#cite-59-1" aria-label="回到正文引用 59">↩ 回到正文</a></li>
+<li id="source-60">World Prison Brief，Thailand（外國籍受刑人占監獄人口 4.8%，2025 年中）。 <a href="https://www.prisonstudies.org/country/thailand" rel="noopener noreferrer">https://www.prisonstudies.org/country/thailand</a><a class="back" href="#cite-60-1" aria-label="回到正文引用 60">↩ 回到正文</a></li>
+<li id="source-61">The Thaiger，Thai police crackdown on illegal immigration leads to 9,532 arrests，2025-02-27（轉述泰國皇家警察）。 <a href="https://thethaiger.com/hot-news/crime/thai-police-crackdown-on-illegal-immigration-leads-to-9532-arrests" rel="noopener noreferrer">https://thethaiger.com/hot-news/crime/thai-police-crackdown-on-illegal-immigration-leads-to-9532-arrests</a><a class="back" href="#cite-61-1" aria-label="回到正文引用 61">↩ 回到正文</a></li>
+<li id="source-62">United Nations DESA, Population Division，World Population Prospects 2024：Population by 5-year age group and sex, medium variant （2025 年與 2050 年年齡性別人口；台灣列為 China, Taiwan Province of China、香港列為 China, Hong Kong SAR）。 <a href="https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_PopulationByAge5GroupSex_Medium.csv.gz" rel="noopener noreferrer">https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_PopulationByAge5GroupSex_Medium.csv.gz</a><a class="back" href="#cite-62-1" aria-label="回到正文引用 62">↩ 回到正文</a></li>
+<li id="source-63">United Nations DESA, Population Division，World Population Prospects 2024：Demographic Indicators, medium variant（中位年齡與總人口；年齡占比與老年扶養比由本報告依 <a class="cite" href="#source-62" aria-label="資料來源 62">[62]</a> 原始年齡組人數計算）。 <a href="https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz" rel="noopener noreferrer">https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz</a><a class="back" href="#cite-63-1" aria-label="回到正文引用 63">↩ 回到正文</a></li>
+<li id="source-64">OECD，Long-Term Care in the Netherlands：Assessments and recommendations（含日本／南韓長照保險起始年 2000／2008、2023 年支出占 GDP 2.4%／1.1%、65 歲以上使用者占比 15.3%／11.7% 比較表）。 <a href="https://www.oecd.org/en/publications/long-term-care-in-the-netherlands_a4f853fd-en/full-report/assessments-and-recommendations-for-the-netherlands_7ebacd5c.html" rel="noopener noreferrer">https://www.oecd.org/en/publications/long-term-care-in-the-netherlands_a4f853fd-en/full-report/assessments-and-recommendations-for-the-netherlands_7ebacd5c.html</a><a class="back" href="#cite-64-1" aria-label="回到正文引用 64">↩ 回到正文</a></li>
+<li id="source-65">Nobu Sato 整理厚生勞動省資料，Japan&#x27;s 570,000 Care Worker Gap by 2040（照護工作者 2024 年 10 月 2,126,227 人、2040 年需求缺口約 57 萬、2025 年 4 月開放外籍居家訪視條件）。 <a href="https://nobusato.jp/en/blog/japan-care-workers-2040-shortfall" rel="noopener noreferrer">https://nobusato.jp/en/blog/japan-care-workers-2040-shortfall</a><a class="back" href="#cite-65-1" aria-label="回到正文引用 65">↩ 回到正文</a></li>
+<li id="source-66">Japan Forward，Foreign Care Workers Surpass 100,000 as Nursing Homes Face Staff Shortages，2026（引厚生勞動省：認定需照護／支援約 720 萬人、外籍福利相關工作者約 10.8 萬人與四條引進路徑語言門檻）。 <a href="https://japan-forward.com/foreign-care-workers-nursing-homes/" rel="noopener noreferrer">https://japan-forward.com/foreign-care-workers-nursing-homes/</a><a class="back" href="#cite-66-1" aria-label="回到正文引用 66">↩ 回到正文</a></li>
+<li id="source-67">Asia Business Daily，Long-Term Care Benefits for the Elderly Surpass 16 Trillion Won，2025（引南韓國民健康保險公團 2024 年長照統計：受益者約 116.5 萬人）。 <a href="https://view.asiae.co.kr/en/article/2025063011170160236" rel="noopener noreferrer">https://view.asiae.co.kr/en/article/2025063011170160236</a><a class="back" href="#cite-67-1" aria-label="回到正文引用 67">↩ 回到正文</a></li>
+<li id="source-68">Korea Herald，Korea may need foreign workers to fill 110,000 elderly care jobs by 2028，2026（引政府資助研究：2024 年照護部門 657,104 人、外籍者 6,644 人、2028 年缺口約 11 萬）。 <a href="https://m.koreaherald.com/article/10694580" rel="noopener noreferrer">https://m.koreaherald.com/article/10694580</a><a class="back" href="#cite-68-1" aria-label="回到正文引用 68">↩ 回到正文</a></li>
+<li id="source-69">Korea Herald，Future of foreign domestic worker program uncertain amid cost concerns，2025（菲律賓家事照護試辦適用最低工資、家庭支付約每小時 16,800 韓元）。 <a href="https://www.koreaherald.com/article/10511332" rel="noopener noreferrer">https://www.koreaherald.com/article/10511332</a><a class="back" href="#cite-69-1" aria-label="回到正文引用 69">↩ 回到正文</a></li>
+<li id="source-70">Korea Times，Gov&#x27;t urged to bring in foreign caregivers to tackle shortage of workers，2023（療養醫院看護含中國籍朝鮮族，2021 年約占三成五；正式長照統計外的人力）。 <a href="https://www.koreatimes.co.kr/southkorea/health/20230116/govt-urged-to-bring-in-foreign-caregivers-to-tackle-shortage-of-workers" rel="noopener noreferrer">https://www.koreatimes.co.kr/southkorea/health/20230116/govt-urged-to-bring-in-foreign-caregivers-to-tackle-shortage-of-workers</a><a class="back" href="#cite-70-1" aria-label="回到正文引用 70">↩ 回到正文</a></li>
+<li id="source-71">報新聞（PChome 轉載），長照人力誰來補？照服員 10 萬人仍缺工，2026（整理衛福部長照 3.0 核定本：照服員 2025 年約 10.3 萬人）。 <a href="https://news.pchome.com.tw/living/meganews/20261105/index-79381141225459335009.html" rel="noopener noreferrer">https://news.pchome.com.tw/living/meganews/20261105/index-79381141225459335009.html</a><a class="back" href="#cite-71-1" aria-label="回到正文引用 71">↩ 回到正文</a></li>
+<li id="source-72">立法院議題研析，長期照顧財務問題之探討，2019（長照 2.0 2017 年實施、採稅收制）。 <a href="https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&amp;pid=190920" rel="noopener noreferrer">https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6590&amp;pid=190920</a><a class="back" href="#cite-72-1" aria-label="回到正文引用 72">↩ 回到正文</a></li>
+<li id="source-73">Taiwan Business TOPICS（美國商會），台灣長照產業前途多舛，2021（1992 年起引入外籍居家看護、長照 2.0 財源）。 <a href="https://topics.amcham.com.tw/2021/09/%e5%8f%b0%e7%81%a3%e9%95%b7%e7%85%a7%e7%94%a2%e6%a5%ad%e5%89%8d%e9%80%94%e5%a4%9a%e8%88%9b/" rel="noopener noreferrer">https://topics.amcham.com.tw/2021/09/%e5%8f%b0%e7%81%a3%e9%95%b7%e7%85%a7%e7%94%a2%e6%a5%ad%e5%89%8d%e9%80%94%e5%a4%9a%e8%88%9b/</a><a class="back" href="#cite-73-1" aria-label="回到正文引用 73">↩ 回到正文</a></li>
+</ol>
+<div class="callout"><strong>口徑總註：</strong>台灣比例分母為本國籍勞動力；西班牙為社保登記者；義大利就業為外國籍、來源組成為外國籍居民；捷克為就業關係筆數；南韓較廣口徑為外籍居民就業者；日本為雇主申報外籍工作者。第 3 章七地口徑各異，香港僅外籍家庭傭工、新加坡無官方國籍分布、南韓含外籍居民就業者。犯罪章節十地指標互不相同：新加坡被捕率為本報告以年中人口粗算，香港被捕為訪客口徑、在囚為非香港居民口徑，馬來西亞與泰國逮捕數受移民執法及專項行動影響，僅作量級與方向比較，不作犯罪率排名。人口金字塔（圖 2、圖 3）為 UN WPP 2024 中位情境 2025 年 7 月 1 日總人口推估，含移工、非居民、長期移民與難民；新加坡 UN 推估總人口低於官方 2025 年 6 月實際值，居民中位年齡與公民 65 歲以上占比引 <a class="cite" id="cite-53-6" href="#source-53" aria-label="資料來源 53">[53]</a> 官方值對照。2050 年老年扶養比同為中位情境推估。照護密度為粗算（分子定義不同、分母 UN 2025 年 65 歲以上人口，未調整工時），僅作量級比較。</div>
+</section>
+</main>
+</div>
+<footer><p>《移工依賴與制度比較》｜Yosia 整理（AI 協助）｜2026 年 12 月 20 日<span class="screen-only">｜<a href="migrant-labour-dependence.pdf" download>下載 PDF 版</a>｜<a href="/">回首頁</a></span><span class="print-only">｜網頁版：https://yosiaken.github.io/research/migrant-labour-dependence/</span></p></footer>
+</body>
+</html>

@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import NoteList from './NoteList.astro';
+import { getResearch } from '../lib/research';
+import { t, localPath, type Lang } from '../site';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t[lang];
+const research = await getResearch();
+---
+<Base lang={lang} title={s.research} description={s.researchIntro}>
+  <p class="back"><a href={localPath(lang, '/')}>← {s.home}</a></p>
+  <h1 class="label">{s.research}</h1>
+  <p class="lead">{s.researchIntro}</p>
+  {research.length > 0 ? <NoteList notes={research} lang={lang} summaries /> : <p>{s.researchEmpty}</p>}
+</Base>
+
+<style>
+  .back { font-size: 14px; margin: 0 0 8px; }
+  .back a { color: var(--muted); }
+  .lead { color: var(--muted); margin: 8px 0 32px; }
+</style>
